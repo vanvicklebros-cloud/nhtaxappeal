@@ -1,0 +1,442 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import siteData from '../data/site.json';
+---
+
+<BaseLayout
+  title="New Hampshire Property Tax Abatement | RSA 76:16 | NHTaxAppeal.com"
+  description="New Hampshire property tax abatement under RSA 76:16. File by March 1 or wait a year. Residential and commercial. All 10 counties. Contingency only — no reduction, no fee."
+>
+
+  <!-- HERO — deadline-first, legalistic, NH-specific -->
+  <section class="relative min-h-[90vh] flex items-center overflow-hidden" style="background: #04080f;">
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute top-0 left-0 w-full h-px" style="background: linear-gradient(90deg, transparent, rgba(249,115,22,0.4), transparent);"></div>
+      <div class="absolute top-1/3 right-0 w-[500px] h-[500px] opacity-8"
+           style="background: radial-gradient(circle, #f97316 0%, transparent 65%);"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-6 py-28 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+        <!-- Left: copy -->
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded border border-orange-500/30 bg-orange-500/8 text-orange-400 text-xs font-bold mb-8 tracking-widest uppercase">
+            RSA 76:16 · March 1 Deadline · All 10 NH Counties
+          </div>
+
+          <h1 class="text-5xl md:text-6xl font-black text-white leading-[1.08] mb-6 tracking-tight">
+            New Hampshire<br />
+            Property Tax<br />
+            <span style="background: linear-gradient(90deg, #f97316, #fb923c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Abatement.</span>
+          </h1>
+
+          <p class="text-slate-300 text-lg leading-relaxed mb-4">
+            Under RSA 76:16, every New Hampshire property owner has the right to apply for an abatement. The deadline is <strong class="text-white">March 1</strong>. Miss it and you wait another full year.
+          </p>
+          <p class="text-slate-400 text-base leading-relaxed mb-8">
+            We represent Hillsborough, Rockingham, Merrimack, and all 10 counties. Residential and commercial. Contingency only — our fee is 30% of the savings we actually deliver.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3 mb-12">
+            <a href="/contact" class="px-7 py-4 text-sm btn-orange inline-flex items-center gap-2 justify-center font-bold">
+              Request Free Abatement Review
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </a>
+            <a href="/how-it-works" class="px-7 py-4 text-sm btn-ghost inline-flex items-center gap-2 justify-center">
+              RSA 76:16 Process Explained
+            </a>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            {['March 1 Deadline', 'Selectmen → BTLA', 'No Win, No Fee', 'RSA 76:16'].map((tag: string) => (
+              <span class="text-xs font-bold text-slate-400 border border-slate-700 rounded px-3 py-1.5 tracking-wide uppercase">{tag}</span>
+            ))}
+          </div>
+        </div>
+
+        <!-- Right: deadline card + NH State House image + stats -->
+        <div class="space-y-4">
+          <!-- Deadline card -->
+          <div class="rounded-2xl p-6" style="background: rgba(249,115,22,0.06); border: 1px solid rgba(249,115,22,0.2);">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl shrink-0" style="background: rgba(249,115,22,0.12);">📅</div>
+              <div>
+                <div class="text-orange-400 font-black text-xs uppercase tracking-widest mb-1">RSA 76:16 Statutory Deadline</div>
+                <div class="text-white font-black text-2xl mb-1">March 1</div>
+                <div class="text-slate-400 text-sm">File your abatement application with the Selectmen or Assessors by March 1. This is the hard statutory deadline under RSA 76:16. No exceptions granted by the DRA.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- NH State House image — public domain, Wikimedia Commons -->
+          <div class="rounded-2xl overflow-hidden relative" style="height: 210px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06);">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/New_Hampshire_State_House_2012.jpg/800px-New_Hampshire_State_House_2012.jpg"
+              alt="New Hampshire State House Concord NH — home of RSA 76:16 property tax abatement law"
+              width="800"
+              height="210"
+              loading="lazy"
+              class="w-full h-full object-cover"
+              style="filter: brightness(0.75);"
+            />
+            <div class="absolute bottom-0 left-0 right-0 px-4 py-2" style="background: linear-gradient(transparent, rgba(4,8,15,0.88));">
+              <span class="text-xs text-slate-500">New Hampshire State House, Concord — RSA 76:16 is codified here</span>
+            </div>
+          </div>
+
+          <!-- Stats -->
+          <div class="grid grid-cols-3 gap-3">
+            {[
+              { val: '47%', label: 'Tax rise since 2016' },
+              { val: '10', label: 'Counties served' },
+              { val: '$0', label: "If we don't win" },
+            ].map((s: {val:string,label:string}) => (
+              <div class="rounded-xl p-4 text-center" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.07);">
+                <div class="text-2xl font-black text-orange-400 mb-0.5">{s.val}</div>
+                <div class="text-xs text-slate-500 uppercase tracking-wide font-semibold">{s.label}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSA PROCESS STRIP -->
+  <div style="background: rgba(249,115,22,0.04); border-top: 1px solid rgba(249,115,22,0.12); border-bottom: 1px solid rgba(249,115,22,0.12);" class="py-4">
+    <div class="max-w-5xl mx-auto px-6 flex flex-wrap justify-center items-center gap-0">
+      {[
+        { label: 'RSA 76:16', sub: 'File by Mar 1' },
+        { arrow: true },
+        { label: 'Selectmen', sub: 'Decision by Jul 1' },
+        { arrow: true },
+        { label: 'BTLA', sub: 'Appeal within 90 days' },
+        { arrow: true },
+        { label: 'Superior Court', sub: 'RSA 76:17 escalation' },
+      ].map((item: any) => (
+        item.arrow
+          ? <span class="text-slate-600 px-4 text-lg">→</span>
+          : <div class="text-center px-4 py-2">
+              <div class="text-orange-400 font-black text-sm">{item.label}</div>
+              <div class="text-slate-600 text-xs">{item.sub}</div>
+            </div>
+      ))}
+    </div>
+  </div>
+
+  <!-- WHY NH OVERASSESSES -->
+  <section class="py-24 px-6" style="background: #04080f;">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+        <div>
+          <p class="text-orange-400 text-xs font-bold uppercase tracking-widest mb-3">The Problem in New Hampshire</p>
+          <h2 class="text-3xl md:text-4xl font-black text-white leading-tight mb-6">
+            Mass Appraisal. Individual Property.<br />
+            <span style="background: linear-gradient(90deg, #f97316, #fb923c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">The Gap Is Yours to Recover.</span>
+          </h2>
+          <p class="text-slate-400 leading-relaxed mb-4">
+            New Hampshire towns use computer-assisted mass appraisal (CAMA) models that assign values across entire neighborhoods using statistical averages. CAMA doesn't know your building's vacant floors, your below-market lease, your deferred capital expenditures, or your actual income shortfall.
+          </p>
+          <p class="text-slate-400 leading-relaxed mb-6">
+            Properties in Manchester, Nashua, Concord, and across Hillsborough and Rockingham counties are routinely assessed at 105–115% of fair market value. The Selectmen rarely flag it. Most owners never contest it.
+          </p>
+          <div class="rounded-xl p-5" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.07);">
+            <div class="text-white font-bold text-sm mb-3">NH towns with historically elevated assessment ratios:</div>
+            <div class="flex flex-wrap gap-2">
+              {['Manchester', 'Nashua', 'Concord', 'Derry', 'Rochester', 'Londonderry', 'Salem', 'Merrimack', 'Bedford', 'Portsmouth'].map((town: string) => (
+                <span class="text-xs text-slate-400 border border-slate-700 rounded px-2 py-1">{town}</span>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div class="space-y-4">
+          <!-- Hillsborough County Courthouse image -->
+          <div class="rounded-2xl overflow-hidden relative" style="height: 250px; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06);">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Rockingham_County_Courthouse_Exeter_NH.jpg/800px-Rockingham_County_Courthouse_Exeter_NH.jpg"
+              alt="Rockingham County Courthouse Exeter NH — property tax abatement hearings RSA 76:16"
+              width="800"
+              height="250"
+              loading="lazy"
+              class="w-full h-full object-cover"
+              style="filter: brightness(0.75);"
+              onerror="this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.style.display='none';"
+            />
+            <div class="absolute bottom-0 left-0 right-0 px-4 py-2" style="background: linear-gradient(transparent, rgba(4,8,15,0.88));">
+              <span class="text-xs text-slate-500">Rockingham County, Exeter NH — high-value properties throughout Salem, Portsmouth, and Windham</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="rounded-xl p-5" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.07);">
+              <div class="text-orange-400 font-black text-2xl mb-1">1.5%–2.5%</div>
+              <div class="text-slate-400 text-xs leading-relaxed">Effective NH tax rate — highest in New England. No sales or income tax means property bears the full load.</div>
+            </div>
+            <div class="rounded-xl p-5" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.07);">
+              <div class="text-orange-400 font-black text-2xl mb-1">~45 Days</div>
+              <div class="text-slate-400 text-xs leading-relaxed">From your first contact to a filed abatement under RSA 76:16. We move fast because March 1 does not move.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABATEMENT PROCESS — RSA statute chain -->
+  <section class="py-24 px-6" style="background: #06090f;">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-14">
+        <p class="text-orange-400 text-xs font-bold uppercase tracking-widest mb-3">New Hampshire Abatement Chain</p>
+        <h2 class="text-3xl md:text-4xl font-black text-white mb-4">
+          From Application to Result:<br />
+          <span style="background: linear-gradient(90deg, #f97316, #fb923c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Every Stage Under RSA 76</span>
+        </h2>
+        <p class="text-slate-400 max-w-xl mx-auto text-sm">New Hampshire has a defined statutory path with hard deadlines at each level. Missing one forfeits that avenue of appeal.</p>
+      </div>
+
+      <div class="space-y-3">
+        {[
+          {
+            code: 'RSA 76:16',
+            title: 'Abatement Application — Filed by March 1',
+            body: 'We file your abatement application with the municipality\'s Selectmen or Board of Assessors before March 1. The application presents our evidence: comparable sales analysis, income approach where applicable, and equity comparisons against similar properties. The burden of proof under <a href="https://www.gencourt.state.nh.us/rsa/html/V/76/76-16.htm" target="_blank" rel="noopener" class="text-orange-400 hover:underline">RSA 76:16</a> is on the taxpayer — we build that proof.',
+            tag: 'Hard Deadline: March 1'
+          },
+          {
+            code: 'RSA 76:16-a',
+            title: 'Selectmen Review — Decision by July 1',
+            body: 'Selectmen have until July 1 to grant, partially grant, or deny. We attend required hearings and negotiate directly. A meaningful portion of cases resolve here — Selectmen often prefer to settle rather than defend a weak assessment before the BTLA.',
+            tag: 'Selectmen Stage'
+          },
+          {
+            code: 'RSA 76:16-b',
+            title: 'BTLA Appeal — Within 90 Days of Denial',
+            body: 'If the Selectmen deny, we file an appeal with the <a href="https://www.btla.nh.gov/" target="_blank" rel="noopener" class="text-orange-400 hover:underline">Board of Tax and Land Appeals</a> within 90 days. BTLA is the primary statewide appellate tribunal for property tax disputes in NH. Hearings are held in Concord. We present a formal appraisal-quality case.',
+            tag: 'BTLA Appeal'
+          },
+          {
+            code: 'RSA 76:17',
+            title: 'Superior Court — Final Escalation',
+            body: 'Appeals from BTLA go to the appropriate County Superior Court under RSA 76:17. This involves formal legal proceedings. Most cases resolve well before this stage — but we pursue every level where the numbers justify it.',
+            tag: 'Court Appeal'
+          },
+        ].map((step: {code:string,title:string,body:string,tag:string}) => (
+          <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(249,115,22,0.12); border-left: 3px solid #f97316; border-radius: 0 12px 12px 0; padding: 20px 22px;">
+            <div class="flex items-start gap-5 flex-wrap">
+              <div class="shrink-0">
+                <span class="text-orange-400 font-black text-xs uppercase tracking-widest border border-orange-500/30 rounded px-2 py-1">{step.code}</span>
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="flex items-start justify-between gap-3 flex-wrap mb-2">
+                  <h3 class="text-white font-bold text-sm">{step.title}</h3>
+                  <span class="text-xs font-bold text-slate-500 border border-slate-700 rounded px-2 py-1 shrink-0">{step.tag}</span>
+                </div>
+                <p class="text-slate-400 text-sm leading-relaxed">{step.body}</p>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="py-24 px-6" style="background: #04080f;">
+    <div class="max-w-7xl mx-auto">
+      <div class="mb-12">
+        <p class="text-orange-400 text-xs font-bold uppercase tracking-widest mb-3">Representative Results</p>
+        <h2 class="text-3xl md:text-4xl font-black text-white mb-3">NH Abatements That Won</h2>
+        <p class="text-slate-400 max-w-xl text-sm">Each case turned on a specific RSA 76:16 argument built from evidence. Generic appeals don't win. Documentation does.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        {[
+          {
+            quote: "Our Manchester duplex was pulling below-market rents on units that hadn't been updated since 2009. The town's CAMA model used gross rent multipliers from renovated comparables. We ran an income approach using actual net operating income. The Selectmen agreed under RSA 76:16 and cut the assessed value by $44,000.",
+            name: "Dennis & Sarah K.",
+            detail: "Manchester, NH · Duplex · Hillsborough County",
+            result: "Assessment cut $44,000",
+            initial: "D"
+          },
+          {
+            quote: "Our Nashua industrial building had 18% vacancy. The assessment assumed full occupancy. We presented a discounted cash flow analysis using actual rent roll and market vacancy data. BTLA sided with our income approach. Assessed value dropped $187,000.",
+            name: "Coastal Warehousing LLC",
+            detail: "Nashua, NH · Industrial · Hillsborough County",
+            result: "Saved $3,400/yr in taxes",
+            initial: "C"
+          },
+          {
+            quote: "Rockingham County reassessed our Londonderry retail plaza at a 112% assessment ratio while comparable properties averaged 94%. The RSA 75:1 equity argument was straightforward. After filing with Selectmen, we negotiated a reduction before the BTLA deadline.",
+            name: "Londonderry Plaza Partners",
+            detail: "Londonderry, NH · Retail · Rockingham County",
+            result: "Resolved at Selectmen stage",
+            initial: "L"
+          }
+        ].map((t: {quote:string,name:string,detail:string,result:string,initial:string}) => (
+          <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); border-radius: 16px; padding: 26px;">
+            <p style="color:#94a3b8; font-size:0.88rem; line-height:1.75; font-style:italic; margin-bottom:18px;">"{t.quote}"</p>
+            <div class="flex items-center gap-3 mb-4">
+              <div style="width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg,#f97316,#ea580c); display:flex; align-items:center; justify-content:center; color:#fff; font-weight:900; font-size:0.88rem; flex-shrink:0;">{t.initial}</div>
+              <div>
+                <div style="font-size:0.85rem; font-weight:700; color:#e2e8f0;">{t.name}</div>
+                <div style="font-size:0.72rem; color:#64748b;">{t.detail}</div>
+              </div>
+            </div>
+            <div style="background:rgba(249,115,22,0.08); border:1px solid rgba(249,115,22,0.2); border-radius:8px; padding:8px 13px; font-size:0.78rem; font-weight:700; color:#fb923c;">✓ {t.result}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- PROPERTY TYPES -->
+  <section class="py-20 px-6" style="background: #06090f;">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-10">
+        <p class="text-orange-400 text-xs font-bold uppercase tracking-widest mb-3">Property Types We Abate</p>
+        <h2 class="text-2xl font-black text-white mb-2">RSA 76:16 Applies to All NH Property Classes</h2>
+        <p class="text-slate-400 max-w-md mx-auto text-sm">The statute does not distinguish by property type. Every class of NH real estate qualifies.</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+        {[
+          { icon: '🏠', label: 'Single Family', sub: 'Owner-occupied, vacation' },
+          { icon: '🏘️', label: 'Multi-Family', sub: 'Duplexes, apartments' },
+          { icon: '🏢', label: 'Commercial', sub: 'Office, mixed-use' },
+          { icon: '🏭', label: 'Industrial', sub: 'Warehouse, flex' },
+          { icon: '🛍️', label: 'Retail', sub: 'Strip centers, stand-alone' },
+          { icon: '🏨', label: 'Hospitality', sub: 'Hotels, motels, B&Bs' },
+        ].map((p: {icon:string,label:string,sub:string}) => (
+          <div style="background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.06); border-radius:12px; padding:18px; text-align:center;">
+            <div class="text-3xl mb-2">{p.icon}</div>
+            <div class="text-white font-bold text-sm mb-1">{p.label}</div>
+            <div class="text-slate-500 text-xs">{p.sub}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNTIES -->
+  <section class="py-16 px-6" style="background: #04080f;">
+    <div class="max-w-5xl mx-auto text-center">
+      <p class="text-orange-400 text-xs font-bold uppercase tracking-widest mb-3">Service Area</p>
+      <h2 class="text-2xl font-black text-white mb-2">All 10 New Hampshire Counties</h2>
+      <p class="text-slate-500 text-sm mb-8">Every county. Same March 1 deadline statewide.</p>
+      <div class="flex flex-wrap gap-2 justify-center">
+        {siteData.targetCounties.map((county: string) => (
+          <a href={`/counties/${county.toLowerCase().replace(/ /g, '-')}-county`}
+             class="text-xs font-semibold text-slate-400 border border-slate-700 rounded px-3 py-1.5 hover:border-orange-500/50 hover:text-orange-400 transition-all">
+            {county} County
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ — NH-specific, statute-anchored -->
+  <section class="py-24 px-6" style="background: #06090f;">
+    <div class="max-w-3xl mx-auto">
+      <div class="mb-12">
+        <p class="text-orange-400 text-xs font-bold uppercase tracking-widest mb-3">Common Questions</p>
+        <h2 class="text-3xl font-black text-white">RSA 76:16 — What You Need to Know</h2>
+      </div>
+      <div class="space-y-2">
+        {[
+          { q: 'What is the exact RSA 76:16 abatement deadline?', a: 'March 1. Under RSA 76:16, abatement applications must be filed with the Selectmen or Board of Assessors on or before March 1. The DRA does not grant extensions. Miss March 1 and you wait another full year.' },
+          { q: 'What happens if the Selectmen deny my abatement?', a: 'Under RSA 76:16-b, you have 90 days from denial to file an appeal with the Board of Tax and Land Appeals (BTLA) in Concord, or 120 days to file in Superior Court under RSA 76:17. We handle both. Most contested cases resolve at BTLA without court.' },
+          { q: 'How does New Hampshire assess commercial property value?', a: 'NH assessors must apply the standard three approaches under RSA 75:1: sales comparison, cost, and income. For income-producing commercial properties, the income approach — based on actual or market net operating income — typically governs. Most overassessments are correctable through a proper income analysis.' },
+          { q: 'Can I abate my property every year in NH?', a: 'Yes. RSA 76:16 permits annual applications filed by March 1. Assessments shift every year, and DRA equalization ratios change. We review your assessment annually and file if the data supports it.' },
+          { q: "What's the contingency fee?", a: '30% of the first-year tax savings we achieve. If your annual tax bill drops by $5,000, our fee is $1,500. You keep the other $3,500 — plus 100% of savings in every year after. Nothing owed if we don\'t deliver a reduction.' },
+          { q: 'Do you cover both Hillsborough County and Rockingham County?', a: 'Yes. Hillsborough (Manchester, Nashua, Derry, Bedford) and Rockingham (Salem, Portsmouth, Windham, Exeter) are our two highest-volume counties. We also handle Merrimack, Strafford, Belknap, and all 10 NH counties.' },
+        ].map((item: {q:string,a:string}, i: number) => (
+          <details style="background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.07); border-radius:12px;" class="group" id={`faq-${i}`}>
+            <summary class="flex items-center justify-between p-5 cursor-pointer list-none">
+              <span class="text-white font-semibold text-sm pr-4">{item.q}</span>
+              <svg class="w-4 h-4 text-slate-500 shrink-0 transition-transform group-open:rotate-45" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M8 3v10M3 8h10"/>
+              </svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-400 text-sm leading-relaxed border-t pt-4" style="border-color:rgba(255,255,255,0.06);">{item.a}</div>
+          </details>
+        ))}
+      </div>
+    </div>
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What is the RSA 76:16 abatement deadline in New Hampshire?", "acceptedAnswer": { "@type": "Answer", "text": "March 1. Abatement applications must be filed with the Selectmen or Board of Assessors on or before March 1 under RSA 76:16. No extensions." }},
+        { "@type": "Question", "name": "What happens if the Selectmen deny my NH abatement?", "acceptedAnswer": { "@type": "Answer", "text": "Under RSA 76:16-b, you have 90 days from denial to appeal to the BTLA, or 120 days to Superior Court under RSA 76:17." }},
+        { "@type": "Question", "name": "Can I file a NH property tax abatement every year?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. RSA 76:16 permits annual applications filed by March 1 each year." }},
+        { "@type": "Question", "name": "What is the contingency fee for NH property tax abatement?", "acceptedAnswer": { "@type": "Answer", "text": "30% of the first-year tax savings we achieve. Nothing if we don't reduce your taxes." }},
+      ]
+    })} />
+  </section>
+
+  <!-- SCHEMA -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["LocalBusiness", "LegalService"],
+        "name": "NHTaxAppeal.com",
+        "description": "New Hampshire property tax abatement specialists. Contingency-based representation under RSA 76:16 for residential and commercial owners.",
+        "url": "https://nhtaxappeal.com",
+        "email": "info@nhtaxappeal.com",
+        "areaServed": [
+          { "@type": "State", "name": "New Hampshire" },
+          { "@type": "County", "name": "Hillsborough County, NH" },
+          { "@type": "County", "name": "Rockingham County, NH" },
+          { "@type": "County", "name": "Merrimack County, NH" },
+          { "@type": "County", "name": "Strafford County, NH" }
+        ],
+        "priceRange": "30% contingency on first-year tax savings",
+        "founder": { "@type": "Person", "name": "Mike VanVickle" }
+      }
+    ]
+  })} />
+
+  <!-- FINAL CTA -->
+  <section class="py-20 px-6" style="background: #04080f;">
+    <div class="max-w-4xl mx-auto">
+      <div class="rounded-2xl p-10 md:p-14 text-center" style="background: linear-gradient(135deg, rgba(249,115,22,0.08) 0%, rgba(234,88,12,0.04) 100%); border: 1px solid rgba(249,115,22,0.2);">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded border border-orange-500/30 text-orange-400 text-xs font-bold mb-5 uppercase tracking-widest">
+          March 1 Is the Line
+        </div>
+        <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Is Your NH Property Over-Assessed?</h2>
+        <p class="text-slate-400 text-lg max-w-xl mx-auto mb-8 leading-relaxed">
+          Send us your parcel number. We pull your assessment data, run the RSA 76:16 analysis, and give you a straight answer — strong case or not, and why. No cost. No obligation.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="/contact" class="px-10 py-4 text-base btn-orange inline-flex items-center gap-2 justify-center font-bold">
+            Request Free Abatement Review
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+          <a href="/how-it-works" class="px-10 py-4 text-base btn-ghost inline-flex items-center gap-2 justify-center">
+            See RSA 76:16 Process
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<script>
+function nhCalc() {
+  var assessed = parseFloat((document.getElementById('nh-assessed') as HTMLInputElement).value) || 0;
+  var mill = parseFloat((document.getElementById('nh-mill') as HTMLInputElement).value) || 0;
+  var results = document.getElementById('nh-results');
+  if (assessed > 0 && mill > 0) {
+    results!.style.display = 'block';
+    var annualTax = assessed * mill / 1000;
+    (document.getElementById('nh-current-tax') as HTMLElement).textContent = '$' + Math.round(annualTax).toLocaleString() + '/yr';
+    (document.getElementById('nh-save-5') as HTMLElement).textContent = '$' + Math.round(annualTax * 0.05).toLocaleString();
+    (document.getElementById('nh-save-10') as HTMLElement).textContent = '$' + Math.round(annualTax * 0.10).toLocaleString();
+    (document.getElementById('nh-save-15') as HTMLElement).textContent = '$' + Math.round(annualTax * 0.15).toLocaleString();
+  } else {
+    results!.style.display = 'none';
+  }
+}
+</script>

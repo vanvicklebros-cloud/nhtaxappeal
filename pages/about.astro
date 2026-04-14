@@ -1,0 +1,155 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import siteData from '../data/site.json';
+---
+
+<BaseLayout
+  title="About | NH Property Tax Abatement Specialist | NHTaxAppeal.com"
+  description="Mike VanVickle handles New Hampshire property tax abatements under RSA 76:16 on a contingency basis. Hillsborough, Rockingham, Merrimack, and all 10 NH counties."
+>
+
+  <!-- HERO -->
+  <section class="relative py-24 px-6 overflow-hidden" style="background: #04080f;">
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute top-0 right-0 w-[500px] h-[350px] opacity-8"
+           style="background: radial-gradient(ellipse, #f97316 0%, transparent 70%);"></div>
+    </div>
+    <div class="relative max-w-4xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded border border-orange-500/30 text-orange-400 text-xs font-bold mb-8 tracking-widest uppercase">
+        RSA 76:16 · All 10 NH Counties · No Win, No Fee
+      </div>
+      <h1 class="text-5xl md:text-6xl font-black text-white tracking-tight leading-tight mb-5">
+        About <span style="background: linear-gradient(90deg, #f97316, #fb923c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">NHTaxAppeal</span>
+      </h1>
+      <p class="text-slate-400 text-lg max-w-2xl leading-relaxed">
+        New Hampshire property tax abatement representation — residential and commercial — under RSA 76:16. Contingency only. March 1 or it doesn't happen.
+      </p>
+    </div>
+  </section>
+
+  <!-- BIO -->
+  <section class="py-20 px-6" style="background: #04080f;">
+    <div class="max-w-4xl mx-auto">
+      <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.07); border-radius: 16px; padding: 40px 44px;">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+          <div class="md:col-span-1">
+            <div class="w-20 h-20 rounded-xl flex items-center justify-center text-3xl font-black text-white mb-4"
+                 style="background: linear-gradient(135deg, #f97316, #ea580c);">MV</div>
+            <div class="text-white font-bold text-xl mb-1">{siteData.owner}</div>
+            <div class="text-orange-400 text-sm font-semibold mb-5">Founder · NHTaxAppeal.com</div>
+            <div class="space-y-2">
+              {[
+                'NH Property Tax Abatement Specialist',
+                'RSA 76:16 — All 10 Counties',
+                'Residential & Commercial',
+                'Selectmen · BTLA · Superior Court',
+              ].map((item: string) => (
+                <div class="flex items-center gap-2 text-slate-400 text-sm">
+                  <svg class="w-4 h-4 text-orange-400 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 8l4 4 6-6"/>
+                  </svg>
+                  {item}
+                </div>
+              ))}
+            </div>
+          </div>
+          <div class="md:col-span-2">
+            <p class="text-orange-400 text-xs font-bold uppercase tracking-widest mb-4">Why I Do This</p>
+            <p class="text-slate-300 leading-relaxed mb-4">
+              New Hampshire has no income tax and no sales tax. The entire state revenue burden falls on property. That means your property tax bill in Manchester, Nashua, or Portsmouth isn't just high in absolute terms — it's structurally high, by design. And town CAMA models make it higher than it should be for a lot of individual owners.
+            </p>
+            <p class="text-slate-400 leading-relaxed mb-4">
+              I built NHTaxAppeal.com because the <a href="https://www.gencourt.state.nh.us/rsa/html/V/76/76-16.htm" target="_blank" rel="noopener" class="text-orange-400 hover:underline">RSA 76:16</a> abatement process works — when you use it correctly. The problem isn't the law. The problem is that most property owners either don't know about the March 1 deadline, don't know what evidence to build, or don't want to sit across from the Selectmen without knowing what they're doing.
+            </p>
+            <p class="text-slate-400 leading-relaxed">
+              I only take cases I think can win. If the numbers don't support an abatement, I'll tell you before you sign anything. The contingency model is the only one I operate on — I don't charge retainers, I don't charge for the initial review, and I don't send invoices unless I produce a reduction in your assessed value.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREDENTIALS + APPROACH -->
+  <section class="py-16 px-6" style="background: #06090f;">
+    <div class="max-w-4xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+        <div style="background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.07); border-radius:14px; padding:28px;">
+          <p class="text-orange-400 text-xs font-bold uppercase tracking-widest mb-4">Scope & Credentials</p>
+          <div class="space-y-4">
+            {[
+              { title: 'RSA 76:16 — The Full Chain', body: 'Abatement application filing, Selectmen hearings, BTLA appeals, and Superior Court escalation under RSA 76:17. Every stage, one firm.' },
+              { title: 'All 10 New Hampshire Counties', body: 'Hillsborough (Manchester, Nashua, Bedford, Derry), Rockingham (Salem, Portsmouth, Londonderry, Windham), Merrimack, Strafford, Belknap, Cheshire, Grafton, Carroll, Sullivan, Coos.' },
+              { title: 'Residential & Commercial', body: 'Single-family, multi-family, office, retail, industrial, hospitality, and special-use properties. Both classes qualify under RSA 76:16.' },
+            ].map((item: {title:string,body:string}) => (
+              <div>
+                <div class="text-white font-bold text-sm mb-1">{item.title}</div>
+                <div class="text-slate-500 text-sm leading-relaxed">{item.body}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.07); border-radius:14px; padding:28px;">
+          <p class="text-orange-400 text-xs font-bold uppercase tracking-widest mb-4">The Non-Negotiables</p>
+          <div class="space-y-4">
+            {[
+              { title: 'March 1 Is the Line', body: 'RSA 76:16 is unambiguous. I never ask a client to rush because I start case prep by January. If you come to me in late February, I may not be able to help — not because I don\'t want to, but because building a proper case takes time.' },
+              { title: 'No Weak Cases', body: 'I review every parcel before accepting it. If the comparable sales data and equalization ratios don\'t support a reduction, I say so in the initial review and walk away. I don\'t bill for this analysis.' },
+              { title: 'One Fee, One Time', body: '30% of the first-year savings, paid after the reduction is confirmed. Nothing in year two. Nothing if I lose. That alignment keeps both sides honest.' },
+            ].map((item: {title:string,body:string}) => (
+              <div>
+                <div class="text-white font-bold text-sm mb-1">{item.title}</div>
+                <div class="text-slate-500 text-sm leading-relaxed">{item.body}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="py-12 px-6" style="background: #04080f;">
+    <div class="max-w-4xl mx-auto">
+      <div class="grid grid-cols-3 gap-4">
+        {[
+          { metric: '10', label: 'NH Counties' },
+          { metric: '$0', label: 'Unless we win' },
+          { metric: 'Mar 1', label: 'The only deadline' },
+        ].map((item: {metric:string,label:string}) => (
+          <div style="background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.07); border-radius:14px;" class="p-6 text-center">
+            <div class="text-3xl md:text-4xl font-black text-orange-400 mb-1">{item.metric}</div>
+            <div class="text-slate-500 text-xs font-medium uppercase tracking-wide">{item.label}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 px-6" style="background: #06090f;">
+    <div class="max-w-3xl mx-auto text-center">
+      <div style="background: linear-gradient(135deg, rgba(249,115,22,0.08) 0%, rgba(234,88,12,0.04) 100%); border: 1px solid rgba(249,115,22,0.2); border-radius: 20px;" class="p-12">
+        <h2 class="text-3xl font-black text-white mb-4">Let's Look at Your NH Assessment</h2>
+        <p class="text-slate-400 text-lg mb-8">
+          Share your parcel number and I'll pull the DRA data. Within two business days: strong case or not, and exactly why.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="/contact" class="inline-flex items-center gap-2 px-8 py-4 text-base btn-orange justify-center font-bold">
+            Request Free Abatement Review
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8h10M9 4l4 4-4 4"/>
+            </svg>
+          </a>
+          <a href={`mailto:${siteData.email}`} class="inline-flex items-center gap-2 px-8 py-4 text-base btn-ghost justify-center">
+            Email Directly
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

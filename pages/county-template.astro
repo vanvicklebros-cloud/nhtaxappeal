@@ -1,0 +1,216 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const counties = await getCollection('counties');
+  return counties.map(county => ({
+    params: { slug: county.id },
+    props: { county },
+  }));
+}
+
+const { county } = Astro.props;
+const { Content } = await render(county);
+
+// Get all counties for cross-linking
+const allCounties = await getCollection('counties');
+const otherCounties = allCounties.filter(c => c.id !== county.id).sort((a, b) => {
+  const nameA = a.data.county ?? a.data.title;
+  const nameB = b.data.county ?? b.data.title;
+  return nameA.localeCompare(nameB);
+});
+---
+
+<BaseLayout
+  title={`${county.data.title} Property Tax Abatement | NHTaxAppeal.com`}
+  description={county.data.description}
+>
+
+  <!-- HERO -->
+  <section class="relative py-24 px-6 overflow-hidden grid-bg">
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] opacity-15"
+           style="background: radial-gradient(ellipse, #f97316 0%, transparent 70%);"></div>
+    </div>
+    <div class="relative max-w-4xl mx-auto">
+      <a href="/counties" class="inline-flex items-center gap-2 text-slate-500 hover:text-orange-400 text-sm mb-10 transition-colors">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M13 8H3M7 4l-4 4 4 4"/>
+        </svg>
+        All Counties
+      </a>
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-orange-500/20 bg-orange-500/5 text-orange-400 text-xs font-semibold mb-6 tracking-wide uppercase">
+        New Hampshire County · Property Tax Abatement
+      </div>
+      <h1 class="text-4xl md:text-5xl font-black text-white tracking-tight leading-tight mb-4">
+        {county.data.title}
+      </h1>
+      <p class="text-slate-400 text-lg max-w-2xl leading-relaxed">{county.data.description}</p>
+    </div>
+  </section>
+
+  <!-- COUNTY DETAILS + CONTENT -->
+  <section class="py-16 px-6">
+    <div class="max-w-4xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-10">
+
+      <!-- MAIN CONTENT -->
+      <div class="lg:col-span-2 prose-dark">
+        <Content />
+      </div>
+
+      <!-- SIDEBAR -->
+      <div class="space-y-5">
+
+        <div class="glass rounded-2xl p-6">
+          <p class="text-orange-400 text-xs font-semibold uppercase tracking-widest mb-4">County Details</p>
+          <div class="space-y-3">
+            {county.data.cadName && (
+              <div>
+                <div class="text-slate-500 text-xs uppercase tracking-wide mb-1">Local Assessor / Selectmen</div>
+                <div class="text-white text-sm font-semibold">{county.data.cadName}</div>
+              </div>
+            )}
+            {county.data.filingDeadline && (
+              <div>
+                <div class="text-slate-500 text-xs uppercase tracking-wide mb-1">Abatement Filing Deadline</div>
+                <div class="text-white text-sm font-semibold">{county.data.filingDeadline}</div>
+              </div>
+            )}
+            {county.data.avgSavings && (
+              <div>
+                <div class="text-slate-500 text-xs uppercase tracking-wide mb-1">Avg. Annual Savings</div>
+                <div class="text-orange-400 text-lg font-black">{county.data.avgSavings}</div>
+              </div>
+            )}
+            {county.data.cadWebsite && (
+              <div>
+                <div class="text-slate-500 text-xs uppercase tracking-wide mb-1">Assessor Website</div>
+                <a href={county.data.cadWebsite} target="_blank" rel="noopener noreferrer"
+                   class="text-orange-400 text-sm hover:underline break-all">
+                  {county.data.cadWebsite.replace('https://', '').replace('http://', '')}
+                </a>
+              </div>
+            )}
+          </div>
+        </div>
+
+        <div class="rounded-2xl p-6 glow-orange"
+             style="background: linear-gradient(135deg, rgba(249,115,22,0.08) 0%, rgba(234,88,12,0.04) 100%); border: 1px solid rgba(249,115,22,0.2);">
+          <div class="text-white font-bold text-base mb-2">File Your Abatement in {county.data.county ?? county.data.title}</div>
+          <p class="text-slate-400 text-sm mb-5 leading-relaxed">
+            Free assessment in 48 hours. We only get paid if we save you money.
+          </p>
+          <a href="/contact" class="inline-flex items-center gap-2 w-full justify-center px-6 py-3 text-sm btn-orange">
+            Get Free Assessment
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8h10M9 4l4 4-4 4"/>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Other Counties Section -->
+  <section class="py-16 px-6 border-t border-white/[0.06]">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-black text-white mb-2">Explore Other New Hampshire Counties</h2>
+      <p class="text-slate-400 text-lg mb-8">Property tax abatement services available statewide. Same 30% contingency model, same expertise.</p>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+        {otherCounties.map(c => (
+          <a href={`/counties/${c.id}`}
+             class="group px-4 py-3 rounded-lg text-sm font-semibold text-slate-400 hover:text-white transition-all"
+             style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06);"
+             onmouseover="this.style.background='rgba(249,115,22,0.1)'; this.style.borderColor='rgba(249,115,22,0.3)'; this.style.color='#f97316';"
+             onmouseout="this.style.background='rgba(255,255,255,0.03)'; this.style.borderColor='rgba(255,255,255,0.06)'; this.style.color='#cbd5e1';">
+            {c.data.county ?? c.data.title}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- BreadcrumbList Schema -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://nhtaxappeal.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Counties",
+        "item": "https://nhtaxappeal.com/counties"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": county.data.title,
+        "item": `https://nhtaxappeal.com/counties/${county.id}`
+      }
+    ]
+  })} />
+
+  <!-- Service Schema -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": `Property Tax Abatement in ${county.data.county ?? county.data.title}`,
+    "description": county.data.description,
+    "serviceType": "Residential & Commercial Property Tax Abatement",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "NHTaxAppeal.com",
+      
+      "email": "info@nhtaxappeal.com",
+      "url": "https://nhtaxappeal.com",
+      "areaServed": {
+        "@type": "City",
+        "name": county.data.county ?? county.data.title,
+        "state": "NH"
+      }
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": county.data.county ?? county.data.title,
+      "state": "NH"
+    },
+    "priceRange": "30% contingency on first-year tax savings",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Property Tax Abatement Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Free Property Tax Assessment"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Abatement Application Filing"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "BTLA Appeal Representation"
+          }
+        }
+      ]
+    }
+  })} />
+
+</BaseLayout>
