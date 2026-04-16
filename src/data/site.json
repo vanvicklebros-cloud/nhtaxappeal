@@ -8,7 +8,7 @@
   "stateAbbr": "NH",
   "serviceType": "Residential & Commercial",
   "feeModel": "30% contingency on tax savings achieved",
-  "phone": null,
+  "phone": "",
   "email": "info@nhtaxappeal.com",
   "owner": "Mike VanVickle",
   "colors": {

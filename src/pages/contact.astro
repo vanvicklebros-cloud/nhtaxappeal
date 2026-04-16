@@ -81,7 +81,7 @@ import siteData from '../data/site.json';
               <input
                 type="tel"
                 name="phone"
-                placeholder="(414) 555-0100"
+                placeholder="(603) 555-0100"
                 class="w-full px-4 py-3 rounded-xl text-white text-sm placeholder-slate-600 outline-none transition-all"
                 style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);"
                 onfocus="this.style.borderColor='rgba(249,115,22,0.4)'"
@@ -238,5 +238,17 @@ import siteData from '../data/site.json';
       </div>
     </div>
   </section>
+
+  <script is:inline>
+    document.querySelector('form[name="property-assessment"]')?.addEventListener('submit', function() {
+      if (typeof gtag === 'function') {
+        gtag('event', 'generate_lead', {
+          event_category: 'form',
+          event_label: 'property_assessment',
+          value: 1
+        });
+      }
+    });
+  </script>
 
 </BaseLayout>
