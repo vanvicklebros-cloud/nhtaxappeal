@@ -1,11 +1,10 @@
 ---
 title: "Cheshire County Property Tax Abatement"
-description: "Expert property tax abatement services for commercial properties in Cheshire County, NH. File by March 1 with our experienced team. 85% win rate."
+description: "Expert property tax abatement services for Keene State College-area properties and Cheshire County commercial real estate under RSA 76:16."
 county: "Cheshire"
 cadName: "City of Keene Assessor & Town Selectmen"
 cadWebsite: "https://www.ci.keene.nh.us/assessing"
 filingDeadline: "March 1"
-avgSavings: "$13,000"
 ---
 
 # Property Tax Abatement in Cheshire County, NH

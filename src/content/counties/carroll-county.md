@@ -1,11 +1,10 @@
 ---
 title: "Carroll County Property Tax Abatement"
-description: "Expert property tax abatement services for commercial properties in Carroll County, NH. File by March 1 with our experienced team. 85% win rate."
+description: "Expert property tax abatement services for commercial properties in Carroll County, NH under RSA 76:16. Seasonal hospitality and mountain resort valuation specialist."
 county: "Carroll"
 cadName: "Town of Conway Assessor & Selectmen"
 cadWebsite: "https://www.conwaynh.org/assessing"
 filingDeadline: "March 1"
-avgSavings: "$12,000"
 ---
 
 # Property Tax Abatement in Carroll County, NH

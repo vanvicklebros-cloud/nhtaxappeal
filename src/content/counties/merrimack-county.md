@@ -1,11 +1,10 @@
 ---
 title: "Merrimack County Property Tax Abatement"
-description: "Concord state capital property tax abatement. Merrimack County NH RSA 76:16 specialist. I-89 corridor, interior towns, Keene. March 1 deadline, 85% win rate."
+description: "Merrimack County property tax abatement for Concord, Keene, and I-89 corridor properties. RSA 76:16 specialist in government-centered and college-town valuations."
 county: "Merrimack"
 cadName: "City of Concord Assessor & Local Town Offices"
 cadWebsite: "https://www.concordnh.gov/assessor"
 filingDeadline: "March 1"
-avgSavings: "$15,600"
 ---
 
 # Property Tax Abatement in Merrimack County: The Government-Anchored Assessment Problem

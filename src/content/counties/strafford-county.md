@@ -1,11 +1,10 @@
 ---
 title: "Strafford County Property Tax Abatement"
-description: "Dover, Rochester, Somersworth property tax abatement. Strafford County NH RSA 76:16 specialist. UNH impact analysis, industrial revitalization overvaluation. March 1 deadline, 85% win rate."
+description: "Strafford County property tax abatement for Dover, Rochester, and Somersworth commercial properties. RSA 76:16 specialist in revitalization and industrial market valuations."
 county: "Strafford"
 cadName: "City of Dover Assessor & Town Selectmen"
 cadWebsite: "https://www.dover.nh.gov/assessing"
 filingDeadline: "March 1"
-avgSavings: "$15,200"
 ---
 
 # Property Tax Abatement in Strafford County: The UNH Effect and Industrial Volatility

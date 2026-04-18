@@ -1,11 +1,10 @@
 ---
 title: "Rockingham County Property Tax Abatement"
-description: "Seacoast property tax abatement for Salem, Derry, Londonderry, Windham, Exeter, Hampton, Portsmouth. Rockingham County NH RSA 76:16 specialist. March 1 deadline, 85% win rate."
+description: "Rockingham County property tax abatement for seacoast and I-93 corridor commercial properties. RSA 76:16 specialist in coastal market dynamics."
 county: "Rockingham"
 cadName: "Town of Salem Assessor & Local Selectmen"
 cadWebsite: "https://www.salem-nh.gov/assessor"
 filingDeadline: "March 1"
-avgSavings: "$18,900"
 ---
 
 # Property Tax Abatement in Rockingham County: Seacoast Market Dynamics and Assessment Pitfalls

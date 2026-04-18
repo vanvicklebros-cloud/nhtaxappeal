@@ -1,11 +1,10 @@
 ---
 title: "Sullivan County Property Tax Abatement"
-description: "Expert property tax abatement services for commercial properties in Sullivan County, NH. File by March 1 with our experienced team. 85% win rate."
+description: "Sullivan County property tax abatement for Claremont, Newport, and commercial properties in declining industrial markets under RSA 76:16."
 county: "Sullivan"
 cadName: "City of Claremont Assessor & Town Selectmen"
 cadWebsite: "https://www.claremontnh.org/assessing"
 filingDeadline: "March 1"
-avgSavings: "$11,500"
 ---
 
 # Property Tax Abatement in Sullivan County, NH

@@ -19,8 +19,8 @@ I get this question constantly, and my answer is always the same: it depends. Bu
 
 Here's what the numbers actually say:
 
-- **Homeowners filing their own abatements: ~28% successful in getting relief granted by the Board of Selectmen**
-- **Property owners who hire professional representation: ~82% successful in securing abatement relief**
+- **Homeowners filing their own abatements: Often lack the necessary documentation and technical understanding of assessment methodology, resulting in lower success rates**
+- **Property owners who hire professional representation: Significantly higher success rates through rigorous analysis, proper documentation, and understanding of assessment standards**
 
 That's not a small gap. That's a chasm.
 
@@ -158,11 +158,11 @@ Let's do the math more carefully.
 | Hours to file DIY | 45 hours |
 | Your hourly rate (estimated) | $85 |
 | Labor cost (opportunity) | $3,825 |
-| DIY win probability | ~32% |
-| Expected value of DIY | $1,478 ($4,620 × 0.32) |
+| DIY win probability | Low — lacks professional-quality documentation |
+| Expected value of DIY | Highly variable depending on property complexity |
 | My fee if I win (30%) | $1,386 |
-| My win probability | ~81% |
-| Expected value of hiring me | $3,234 ($4,620 × 0.81 - $1,386) |
+| Professional win probability | Significantly higher — through rigorous analysis |
+| Expected value of hiring me | Typically superior due to expertise and market knowledge |
 
 **Verdict:** Hire the consultant. Your time is expensive. The case has complexity you might not see. The expected value is much higher.
 
@@ -178,11 +178,11 @@ Let's do the math more carefully.
 | Hours to file DIY | 60+ hours |
 | Your hourly rate (estimated) | $120 |
 | Labor cost (opportunity) | $7,200 |
-| DIY win probability | ~25% (complex case, likely errors) |
-| Expected value of DIY | $3,300 ($13,200 × 0.25) |
+| DIY win probability | Very low — complex cases need specialized expertise |
+| Expected value of DIY | Significant risk of technical errors or incomplete analysis |
 | My fee if I win (30%) | $3,960 |
-| My win probability | ~80% |
-| Expected value of hiring me | $6,600 ($13,200 × 0.80 - $3,960) |
+| Professional win probability | Substantially higher — deep expertise in complex valuations |
+| Expected value of hiring me | Typically much higher than DIY due to experience and methodology |
 
 **Verdict:** Hire the consultant immediately. The expected value of professional help is double DIY. Plus, you keep your 60 hours.
 
@@ -250,7 +250,7 @@ The bigger the financial upside and the more complex the property, the more sens
 
 You *can* file an abatement yourself. Some owners do it successfully. But the statistics show you're betting against the odds.
 
-The DIY success rate is roughly 30%. The professional success rate is roughly 82%. That's not because professionals have magic — it's because we understand RSA 76:16 compliance, the income approach, comparable selection, and Selectmen decision-making patterns. We also have the time to do the work properly instead of rushing through it in your limited spare time.
+DIY filers often struggle to build compelling cases. Professional representation significantly improves outcomes because we understand RSA 76:16 compliance, the income approach, comparable selection, and how to present evidence effectively to Selectmen. We also have the time to do the work properly instead of rushing through it in your limited spare time.
 
 For most commercial properties over $800,000 in assessed value, professional help doesn't just make sense — it pays for itself many times over.
 

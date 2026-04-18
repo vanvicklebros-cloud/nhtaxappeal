@@ -1,11 +1,10 @@
 ---
 title: "Belknap County Property Tax Abatement"
-description: "Lakes Region property tax abatement for Laconia, Meredith, Gilford, Tilton. Belknap County NH RSA 76:16 specialist. Seasonal tourism assessment issues. March 1 deadline, 85% win rate."
+description: "Lakes Region property tax abatement for Laconia, Meredith, Gilford, and Tilton under RSA 76:16. Specialist in seasonal property valuation challenges and tourism-driven assessment corrections."
 county: "Belknap"
 cadName: "City of Laconia Assessor & Town Selectmen"
 cadWebsite: "https://www.laconianh.gov/assessing"
 filingDeadline: "March 1"
-avgSavings: "$13,800"
 ---
 
 # Property Tax Abatement in Belknap County: The Seasonal Tourism Valuation Crisis

@@ -1,11 +1,10 @@
 ---
 title: "Coos County Property Tax Abatement"
-description: "Expert property tax abatement services for commercial properties in Coos County, NH. File by March 1 with our experienced team. 85% win rate."
+description: "Coos County property tax abatement specialist for industrial, mill, and commercial properties under RSA 76:16 in declining economic markets."
 county: "Coos"
 cadName: "City of Berlin Assessor & Town Selectmen"
 cadWebsite: "https://www.ci.berlin.nh.us/assessing"
 filingDeadline: "March 1"
-avgSavings: "$10,500"
 ---
 
 # Property Tax Abatement in Coos County, NH

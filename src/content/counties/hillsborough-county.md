@@ -1,11 +1,10 @@
 ---
 title: "Hillsborough County Property Tax Abatement"
-description: "Expert property tax abatement services for Manchester, Nashua, and Hillsborough County, NH. RSA 76:16 abatement specialist with 85% win rate. March 1 deadline."
+description: "Hillsborough County property tax abatement for Manchester, Nashua, and southern NH commercial properties. RSA 76:16 specialist serving all property types."
 county: "Hillsborough"
 cadName: "Town of Manchester Assessor & Local Selectmen"
 cadWebsite: "https://www.manchester-nh.gov/assessor"
 filingDeadline: "March 1"
-avgSavings: "$16,500"
 ---
 
 # Property Tax Abatement in Hillsborough County: Navigating New Hampshire's Largest County

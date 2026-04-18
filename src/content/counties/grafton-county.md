@@ -1,11 +1,10 @@
 ---
 title: "Grafton County Property Tax Abatement"
-description: "Expert property tax abatement services for commercial properties in Grafton County, NH. File by March 1 with our experienced team. 85% win rate."
+description: "Grafton County property tax abatement for Upper Valley, Dartmouth-Hitchcock, and White Mountains commercial properties under RSA 76:16."
 county: "Grafton"
 cadName: "City of Lebanon Assessor & Town Selectmen"
 cadWebsite: "https://www.lebanonnh.gov/assessing"
 filingDeadline: "March 1"
-avgSavings: "$13,500"
 ---
 
 # Property Tax Abatement in Grafton County, NH
