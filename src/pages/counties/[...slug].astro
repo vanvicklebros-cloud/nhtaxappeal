@@ -98,12 +98,12 @@ const otherCounties = allCounties.filter(c => c.id !== county.id).sort((a, b) =>
 
         <div class="rounded-2xl p-6 glow-orange"
              style="background: linear-gradient(135deg, rgba(249,115,22,0.08) 0%, rgba(234,88,12,0.04) 100%); border: 1px solid rgba(249,115,22,0.2);">
-          <div class="text-white font-bold text-base mb-2">File Your Abatement in {county.data.county ?? county.data.title}</div>
+          <div class="text-white font-bold text-base mb-2">Challenge Your {county.data.county ?? county.data.title} Assessment</div>
           <p class="text-slate-400 text-sm mb-5 leading-relaxed">
-            Free assessment in 48 hours. We only get paid if we save you money.
+            Send us your parcel number. We pull DRA equalization data for your municipality and compare it against arm's-length sales from the RETT registry.
           </p>
           <a href="/contact" class="inline-flex items-center gap-2 w-full justify-center px-6 py-3 text-sm btn-orange">
-            Get Free Assessment
+            Request Abatement Analysis
             <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M3 8h10M9 4l4 4-4 4"/>
             </svg>

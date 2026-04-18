@@ -4,8 +4,8 @@ import siteData from '../data/site.json';
 ---
 
 <BaseLayout
-  title="Free Assessment | NHTaxAppeal.com"
-  description="Request your free New Hampshire property tax assessment. No obligation — we'll tell you within 48 hours if you have a strong case and how much you can save."
+  title="Free Abatement Analysis | NHTaxAppeal.com"
+  description="Request a free RSA 76:16 abatement analysis for your New Hampshire property. We review your assessment against equalization ratios and comparable sales — no obligation."
 >
 
   <!-- HERO -->
@@ -17,13 +17,13 @@ import siteData from '../data/site.json';
     <div class="relative max-w-3xl mx-auto text-center">
       <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-orange-500/20 bg-orange-500/5 text-orange-400 text-xs font-semibold mb-8 tracking-wide uppercase">
         <span class="w-1.5 h-1.5 rounded-full bg-orange-400 animate-pulse"></span>
-        Response within 48 hours
+        RSA 76:16 abatement analysis — no cost, no commitment
       </div>
       <h1 class="text-4xl md:text-5xl font-black text-white tracking-tight leading-tight mb-4">
-        Request Your <span class="gradient-text text-glow">Free Assessment</span>
+        Start Your <span class="gradient-text text-glow">Abatement Analysis</span>
       </h1>
       <p class="text-slate-400 text-lg leading-relaxed">
-        Fill out the form below. We pull your assessment data, run the numbers, and tell you exactly what we think you can save — no strings attached.
+        Tell us about your property. We cross-reference your town's assessed value against DRA equalization ratios, recent arm's-length sales from the RETT registry, and income data to determine whether an RSA 76:16 abatement is worth pursuing.
       </p>
     </div>
   </section>
@@ -35,13 +35,13 @@ import siteData from '../data/site.json';
       <!-- FORM -->
       <div class="lg:col-span-2">
         <form
-          name="property-assessment"
+          name="nh-abatement-review"
           method="POST"
           data-netlify="true"
           netlify-honeypot="bot-field"
           class="glass rounded-2xl p-8 space-y-5"
         >
-          <input type="hidden" name="form-name" value="property-assessment" />
+          <input type="hidden" name="form-name" value="nh-abatement-review" />
           <p class="hidden">
             <label>Don't fill this out: <input name="bot-field" /></label>
           </p>
@@ -165,14 +165,14 @@ import siteData from '../data/site.json';
           </div>
 
           <button type="submit" class="w-full px-8 py-4 text-base btn-orange inline-flex items-center justify-center gap-2">
-            Submit — Get My Free Assessment
+            Submit — Start My Abatement Analysis
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M3 8h10M9 4l4 4-4 4"/>
             </svg>
           </button>
 
           <p class="text-slate-600 text-xs text-center">
-            No spam. No sales calls. We'll respond within 48 hours with an honest assessment.
+            No spam. We review your municipality's assessed value against DRA data and give you a straight answer on whether an abatement application makes sense.
           </p>
         </form>
       </div>
@@ -181,12 +181,12 @@ import siteData from '../data/site.json';
       <div class="space-y-5">
 
         <div class="glass rounded-2xl p-6">
-          <p class="text-orange-400 text-xs font-semibold uppercase tracking-widest mb-4">What Happens Next</p>
+          <p class="text-orange-400 text-xs font-semibold uppercase tracking-widest mb-4">After You Submit</p>
           <div class="space-y-4">
             {[
-              { step: '1', title: 'We research your property', body: 'Pull assessment data, run income analysis and comparable sales.' },
-              { step: '2', title: 'You get our honest take', body: 'Within 48 hours — case strength, savings estimate, recommendation.' },
-              { step: '3', title: 'You decide', body: 'If you want to move forward, we send two simple forms to sign.' },
+              { step: '1', title: 'DRA data pull & ratio check', body: 'We pull your municipality\'s equalization ratio from the DRA and cross-reference your assessed value against recent RETT sales in your town.' },
+              { step: '2', title: 'Abatement strength report', body: 'Within two business days you get a clear answer: is your assessment defensible, or does the data support an RSA 76:16 filing?' },
+              { step: '3', title: 'One authorization to sign', body: 'If the numbers support an abatement, we send the authorization form and contingency agreement. We prepare and file the application before March 1.' },
             ].map(item => (
               <div class="flex gap-3 items-start">
                 <div class="w-6 h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5"
@@ -240,11 +240,11 @@ import siteData from '../data/site.json';
   </section>
 
   <script is:inline>
-    document.querySelector('form[name="property-assessment"]')?.addEventListener('submit', function() {
+    document.querySelector('form[name="nh-abatement-review"]')?.addEventListener('submit', function() {
       if (typeof gtag === 'function') {
         gtag('event', 'generate_lead', {
-          event_category: 'form',
-          event_label: 'property_assessment',
+          event_category: 'nh_abatement_form',
+          event_label: 'rsa_76_16_abatement_review',
           value: 1
         });
       }

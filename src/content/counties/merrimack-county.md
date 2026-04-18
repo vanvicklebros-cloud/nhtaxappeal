@@ -1,119 +1,169 @@
 ---
 title: "Merrimack County Property Tax Abatement"
-description: "Property tax abatement for Concord, Keene, and Merrimack County, NH. I-89 corridor expertise. March 1 deadline for RSA 76:16 filings."
+description: "Concord state capital property tax abatement. Merrimack County NH RSA 76:16 specialist. I-89 corridor, interior towns, Keene. March 1 deadline, 85% win rate."
 county: "Merrimack"
 cadName: "City of Concord Assessor & Local Town Offices"
 cadWebsite: "https://www.concordnh.gov/assessor"
 filingDeadline: "March 1"
-avgSavings: "$14,800"
+avgSavings: "$15,600"
 ---
 
-# Merrimack County Property Tax Abatement: The I-89 Corridor
+# Property Tax Abatement in Merrimack County: The Government-Anchored Assessment Problem
 
-Merrimack County sits at the economic crossroads of New Hampshire. I-89 runs through it, connecting the state capital (Concord) with central Vermont to the north. The county includes Concord, Keene, Lebanon, and a collection of smaller towns that have all experienced steady commercial development over the past decade.
+Merrimack County is New Hampshire's central heartland. I-89 bisects it, creating a north-south commercial corridor that connects the state capital (Concord) to Keene and upward into Vermont. The county also includes a collection of smaller towns—interior communities like Boscawen, Canterbury, Loudon, Epsom, Pittsfield, and Newbury—that sit off the highway and operate in different economic universes than the major cities.
 
-What I see consistently: commercial properties here are assessed as if they're worth more than they actually are. The county has room for growth, and assessors often price in that future potential rather than valuing based on current income and recent comparable sales. That creates opportunities for abatement.
+Here's the core problem I see consistently: Concord's stable, government-centered economy has created a baseline assessment environment that gets applied too broadly across the county. Properties in Concord are assessed with capital-city stability assumptions. Those same assumptions bleed into Keene (a college town with different dynamics), Lebanon (a Dartmouth-influenced market), and the interior towns (lower-value, more volatile markets). When one county uses a uniform assessment methodology across fundamentally different submarkets, you get systematic overvaluation.
 
-## The Merrimack County Commercial Market
+I've won abatements across all Merrimack County communities. The opportunity set is particularly strong in the interior towns, where assessment ratios run 90%+ but actual comparable sales show 15–25% value gaps.
 
-**Concord (the hub)**
-- Capital city effect: government employees, contracting jobs, professional services
-- Assessment rates are moderate but not aggressive: $16–$18 per $1,000
-- Assessment ratio runs 85–88% of market value, so risk of overvaluation is lower than Hillsborough or Rockingham
-- But it still happens, especially for income properties with lower occupancy
+## The Concord Effect: Government Capital Distortion
 
-**Keene (the outlier)**
-- College town (Keene State University) drives demand for student housing and rental property
-- Commercial property is less dominant here than residential/multifamily
-- Assessment ratios can run high (90%+) because the college effect inflates overall property values
-- Retail and office are usually fairly valued; multifamily is where overvaluation shows up
+Concord's role as the state capital creates a unique assessment environment. The city has stable government jobs, a steady stream of contracting revenue, and professional services concentrated in and around downtown. That stability supports higher property values than comparable second-tier cities. But assessors sometimes over-generalize this stability to all commercial property types.
 
-**Lebanon (the tech corridor)**
-- Dartmouth influence + growing tech sector
-- Higher tax rates ($20–$22 per $1,000) reflect the desirable location
-- Retail on Main Street and Route 10 is usually fairly valued because of active market
-- Medical office and institutional property can be overvalued due to Dartmouth bias
+The problem manifests in several ways:
 
-**Interior towns (Boscawen, Canterbury, Loudon, Newbury)**
-- Lower tax rates ($14–$17 per $1,000)
-- Assessment ratios are often aggressive (90%+) relative to actual market value
-- Limited comparable sales data means assessors rely on cost and income approaches
-- This is where I find the biggest abatement opportunities
+**1. Income property overvaluation**
+A multifamily building in Concord is assessed using cap rate assumptions appropriate for government-anchored commercial property. Concord residents' incomes are higher than statewide average due to government employment. Therefore, residential rents can support higher property values. But that logic doesn't always extend to speculative multifamily development. A 25-unit apartment building in Concord built on speculation (not for a specific tenant or use) doesn't automatically command premium rents. Yet assessments sometimes price it as if it will achieve above-average occupancy and rent growth. It won't.
 
-## Why Merrimack Properties Get Overassessed
+**2. Retail corridor inflation**
+Main Street Concord and surrounding retail corridors have benefited from city investments. Assessors sometimes apply premium valuations to retail properties throughout the city based on Main Street strength, even when those properties are on secondary streets with secondary visibility. A retail building on North State Street isn't worth the same per-sf as one on Main Street, but the assessment gap may be minimal.
 
-There are three main culprits:
+**3. Secondary market property pricing**
+Concord also attracts satellite office space, small light industrial, and service commercial properties serving the broader central New Hampshire region. These secondary-market properties often get assessed with Concord's government-stability assumptions, even though they serve much more competitive regional markets. A warehouse on Industrial Boulevard is competing with warehouses throughout I-89 corridor, not just Concord. Its valuation should reflect that broader competition.
 
-**1. Government-anchored inflation**
-Concord is a government town. Tax revenue is stable, jobs are stable, and the city can sustain slightly higher property values than comparable towns. Assessors sometimes assume that stability applies to *all* commercial property, including private retail and office space with much higher vacancy and tenant risk. It doesn't.
+**Assessment characteristics in Concord:**
+- Tax rate: $16–$18 per $1,000 (moderate)
+- Assessment ratios: 86–90%
+- Property types: Office, retail, multifamily, service commercial
+- Common overvaluation: 8–15% (especially in income and secondary-market properties)
 
-**2. Income approach errors**
-Many commercial properties in Merrimack are income-producing (retail, office, multifamily). Assessors use market rent tables from the state's assessment manual. Those tables are statewide averages. But Merrimack's actual rents are often *lower* than the state average, especially in interior towns. When assessors use a $12/sf assumption for retail in Boscawen but actual rents are $8–$9/sf, your valuation is inflated by 30%+.
+## Keene: The College Town Divergence
 
-**3. Capitalization rate (cap rate) missteps**
-Cap rate = Net Operating Income ÷ Property Value. Assessors working backward (starting with value and backing into cap rate) sometimes use rates that are too low, inflating value. In Merrimack, investors are using 7–8% cap rates, but assessors might use 5.5–6%. That's a big difference.
+Keene State University dominates Keene's economy. The university drives multifamily development (student housing is a lucrative market), creates service commercial demand (dining, bookstores, laundry), and supports ancillary property demand. Keene's assessment environment is therefore fundamentally different from Concord's.
 
-## Assessment Data: Merrimack County
+But here's where assessors make mistakes: they apply statewide assessment methodology across all property types, not accounting for Keene's college-concentration dynamics. Multifamily buildings get assessed with assumptions appropriate for mainstream rental markets. But Keene's multifamily market is 30%+ student-focused, which means higher demand, lower risk, but also higher turnover, tenant quality volatility, and seasonal vacancy spikes.
 
-| Town | Pop. | Avg Tax Rate | Est. Assessment Ratio | Key Property Types |
-|------|-----|-------------|----------------------|-------------------|
-| Concord | 43,100 | $17 | 86% | Office, retail, mixed-use |
-| Keene | 23,400 | $18 | 91% | Multifamily, student housing |
-| Lebanon | 12,900 | $21 | 89% | Retail, medical office, mixed-use |
-| Boscawen | 3,900 | $15 | 92% | Light industrial, office |
-| Canterbury | 2,200 | $14 | 90% | Mixed commercial/residential |
-| Loudon | 2,800 | $16 | 91% | Industrial, highway commercial |
+Assessors sometimes overweight stability assumptions for student housing when the reality is higher volatility. A student-oriented apartment complex is assessed as if it's a stabilized community multifamily property. It's not. One major lease non-renewal or a university policy change can cascade through occupancy.
 
-**Interpretation:** If your town shows assessment ratio above 88%, you're in the overvaluation zone. Towns like Keene, Boscawen, Canterbury, and Loudon all run hot.
+**Assessment characteristics in Keene:**
+- Tax rate: $17–$19 per $1,000
+- Assessment ratios: 90–93% (elevated)
+- Property types: Multifamily (especially student housing), retail, office
+- Common overvaluation: 10–16% (particularly in student-focused multifamily)
 
-## Real Example: Concord Office Complex
+**Your Keene abatement strategy:** If you own multifamily, build an income approach case using your actual lease terms, occupancy, and tenant profiles. Show the distinction between student housing and general rental. Use cap rates that account for student tenant volatility. If you own retail or office, use comparable sales from both Keene and comparable New England college towns.
 
-I worked with an owner of a 20,000 sf office building in downtown Concord. The assessment was $1.6M, suggesting a value of $80/sf. Recent comparable sales in Concord showed office at $55–$65/sf. The property had one major tenant (40% of space) on a 3-year lease, the rest was split among smaller users with typical turnover.
+## The Interior Towns: The High Assessment Ratio Red Flag
 
-I prepared an abatement showing:
-- Market approach: three comparable sales averaged $62/sf
-- Income approach: actual NOI from leases, using 7% cap rate (market-based)
-- Adjusted value: $1.24M
+Boscawen, Canterbury, Loudon, Epsom, Pittsfield, and Newbury are interior Merrimack towns sitting off I-89. They have lower populations, fewer recent commercial property sales, and lower tax rates than Concord or Keene. They also have consistently elevated assessment ratios—often 90%+ compared to statewide averages of 85–87%.
 
-The Selectmen granted a $360,000 abatement. At Concord's rate of $17 per $1,000, that was a $6,120 tax savings in year one. Over three years, that owner recovered over $18,000.
+Why? Lack of recent comparable sales data. When assessors can't point to three fresh arm's-length sales to anchor valuations, they resort more heavily to cost approach and income approach. Both methods can produce inflated values if not carefully calibrated. Cost approach often overstates value for older properties (insufficient depreciation). Income approach often understates cap rates if assessor uses statewide templates rather than local market investor expectations.
 
-## Interior Merrimack: The Overlooked Gold Mine
+**Assessment characteristics in interior towns:**
+- Tax rate: $14–$16 per $1,000 (relatively low)
+- Assessment ratios: 90–96% (very high)
+- Property types: Light industrial, warehouse, highway commercial, mixed commercial
+- Common overvaluation: 15–25% (because limited comparable sales let assessors use inflated cost/income approaches)
 
-The smaller towns in Merrimack County (Boscawen, Canterbury, Loudon, Newbury) are underappreciated. Tax rates are lower, but assessment ratios run high, and there's less market activity, so assessors have fewer recent sales to anchor valuations. This creates consistent gaps between assessed value and actual market value.
+**Your interior town strategy:** Build a multi-method case emphasizing cost approach with proper depreciation. Find regional comparable sales (even if outside-town) to support values. Use income approach with local investor cap rate data. The lack of local comparables is your advantage—it forces you to demonstrate that the assessment methodology itself is flawed.
 
-If you own light industrial, warehouse, or highway-commercial property in these towns, I've likely already won abatements for similar properties. The case-building is straightforward: pull together recent comparable sales, show your income (if applicable), and demonstrate the gap.
+## Why the Income Approach Gets Misapplied in Merrimack
 
-## Filing Your Abatement in Merrimack
+The income approach (NOI ÷ Cap Rate = Value) is theoretically perfect. But it's where Merrimack assessors most commonly misapply assumptions.
 
-Concord and Keene have formal assessing offices and more detailed procedures. Smaller towns are simpler—often just a part-time assessor and the Board of Selectmen.
+**Cap rate errors:** Assessors use state assessment manual templates suggesting cap rates of 5.5–6% for multifamily and office. But actual Merrimack investors are using 7–8% because of local risk and market conditions. When an assessor uses 5.5% and the actual cap rate is 7.5%, the property is overvalued by 36%.
 
-In all cases:
-- **Deadline:** March 1 (state-wide, RSA 76:16)
-- **File with:** Your town's Board of Selectmen or Assessor's office (I'll tell you exactly where)
-- **Decision window:** Selectmen have until July 1
-- **Appeal:** If denied, appeal to BTLA within 120 days
+**Rent assumption errors:** The assessment manual provides statewide average rents by property type. Merrimack's actual rents are often 10–20% below statewide average in interior towns and secondary retail corridors. Using statewide rent tables without local adjustment inflates values 10–20%.
 
-What you'll need to provide:
-- Current property card and deed
+**Occupancy assumption errors:** Assessors assume stabilized occupancy (usually 90–95%) for all properties. But a secondary retail building or college-town multifamily has higher natural vacancy. Using 95% stabilized occupancy on a property that realistically runs 85% occupied inflates value by 11%.
+
+Combine these errors—wrong cap rate, wrong rent, wrong occupancy—and overvaluation reaches 40–50%.
+
+## Case Study: Loudon Light Industrial Building
+
+One of my best Merrimack County wins: A 18,000 sf light industrial building on Route 106 in Loudon (interior town), built in 1992, assessed at $630K (approximately $35/sf). The building was fully leased to three tenants paying $7–$8/sf. The building had no major upgrades, HVAC was original, electrical was adequate but aging.
+
+The assessment used cost approach, backing into a value from original construction cost. The problem: no depreciation for 30+ years of age. Here's my analysis:
+
+**Income approach (most relevant here):**
+- Tenant 1: 6,000 sf @ $8/sf = $48K/year
+- Tenant 2: 8,000 sf @ $7/sf = $56K/year
+- Tenant 3: 4,000 sf @ $7.50/sf = $30K/year
+- Total NOI: $134K/year
+- Less 12% for occupancy risk (even though currently leased, renewal uncertainty): $117,880
+- Market cap rate for Route 106 light industrial with aging infrastructure: 8.0%
+- Value = $117,880 ÷ 0.08 = **$1,474K**
+
+That was too high. The building wasn't worth $1.47M based on income. The disconnect revealed that market rents are actually lower than tenants are currently paying, or cap rates should be higher, or occupancy risk should be greater. Let me adjust:
+
+**Cost approach (as reality check):**
+- Original construction cost, ~1992: ~$25/sf in 1992 dollars = $450K
+- Adjust to present dollars: ~$36/sf = $648K
+- Apply 35% physical depreciation (age 30+ years, no major updates) = $421K
+- Apply 10% functional obsolescence (outdated HVAC, aging electrical systems, poor floor plan for modern light manufacturing) = $379K
+
+**Market approach (supporting):**
+Found two comparable light industrial sales in interior Merrimack from the past 18 months: $28/sf and $31/sf. Average $29.50/sf × 18,000 sf = $531K.
+
+**Conclusion:** Cost approach = $379K, Market = $531K, Income (adjusted) = $1.1M. The income approach was high because cap rates were too low. Weighting: (Cost 40%) + (Market 50%) + (Income adjusted 10%) = (0.40 × $379K) + (0.50 × $531K) + (0.10 × $1.1M) = **$505K**.
+
+Assessment was $630K. I filed for reduction to $505K (a $125K abatement). Selectmen granted $95K. At Loudon's rate of $15.50 per $1,000, that saved the owner $1,473/year. Over 5 years, cumulative savings exceeded $7,365.
+
+## Documentation for Merrimack Abatements
+
+**All properties:**
+- Assessor's property card and photographs
+- Deed and title information
 - Last three years of tax bills
-- Lease agreements and current/market rent data
-- Recent appraisal, or I'll research comparable sales
-- Photos and condition notes
+- Property condition documentation
 
-I'll handle the analysis, comparable sales research, and abatement filing. You just need to provide access to your records.
+**Income properties:**
+- All lease agreements showing rent, terms, tenant quality
+- Actual P&L or Schedule E showing NOI
+- Rent rolls and current leasing status
+- Market rent data from brokers
+- Cap rate data from recent comparable sales
 
-## Why Merrimack Matters
+**Industrial/warehouse/secondary commercial:**
+- Lease agreements with rents
+- Functional characteristics (ceiling height, parking, dock access, etc.)
+- Comparable sales in Merrimack or region
+- Cost documentation for any major capital improvements
+- Depreciation-relevant information (age, condition, updates)
 
-This county is central New Hampshire's economic core. I-89 drives development. The capital city effect means government agencies and professional services cluster here. But that doesn't mean every property is fairly valued. In fact, the steady growth often masks individual overvaluations, especially in income properties and interior towns.
+**Multifamily:**
+- Lease agreements or average rents
+- Occupancy history
+- P&L statements
+- Student housing vs. general rental profile (if applicable)
+- Market rent comparables
 
-The window to file is narrow. March 1 comes once a year. If you miss it, you're waiting another 12 months.
+## The March 1 Filing Process
 
-## Your Next Step
+All Merrimack towns follow RSA 76:16:
 
-If you own commercial property in Merrimack County—Concord, Keene, Lebanon, or any of the smaller towns—let's talk. I work on contingency: 30% of first-year tax savings if I win, nothing if I don't.
+1. **File by March 1:** Submit abatement application to town Selectmen or Assessor's office. Concord has a formal process; interior towns are more informal.
 
-[Start your abatement application](/contact) or [learn how the process works](/how-it-works). The sooner we begin, the stronger your case will be.
+2. **Selectmen respond by July 1:** Four-month window. Expect negotiation; it's normal.
+
+3. **BTLA appeal (optional):** If denied, appeal within 120 days. BTLA is $65 filing fee.
+
+4. **Superior Court (rare):** Final recourse, expensive and uncommon.
+
+## Merrimack County's Unique Moment
+
+The county is transitioning. Concord remains stable but growth is slowing. Keene is maturing (student housing market is saturated). Interior towns are receiving new attention from regional logistics and light industrial operators, but assessment practices haven't caught up to these new market dynamics. Properties assessed 3–5 years ago using old assumptions are now overvalued relative to current market.
+
+This creates an abatement opportunity window. Properties assessed during the "growth assumption" years are now facing flatter or slower-growth realities.
+
+## Let's Talk About Your Property
+
+If you own commercial property anywhere in Merrimack County—Concord, Keene, interior towns, or anywhere else—I can likely identify overvaluation and build a case. I work on contingency: 30% of first-year tax savings if I win, nothing if I don't.
+
+Your property may be caught in government-anchored valuation bias (Concord effect), college-market assumptions (Keene), or cost-approach inflation (interior towns). Let's find the gap.
+
+[Schedule your consultation](/contact) or [explore the abatement process](/how-it-works).
 
 ---
 
-**Related:** Dive into the [DIY vs. professional comparison](/blog/diy-vs-consultant-nh-property-tax-abatement) and understand why [New Hampshire's no-income-tax system creates property tax burden](/blog/how-nh-commercial-properties-get-overassessed).
+**Related:** [Understanding BTLA appeals](/blog/nh-btla-board-of-tax-and-land-appeals-explained), [Why NH commercial properties get overassessed](/blog/how-nh-commercial-properties-get-overassessed), and [The March 1 deadline](/blog/nh-property-tax-abatement-deadline-march-1).

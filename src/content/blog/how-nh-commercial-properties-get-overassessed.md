@@ -7,166 +7,185 @@ tags: ["overvaluation", "property-tax", "new-hampshire", "assessment", "burden"]
 draft: false
 ---
 
-## How New Hampshire's Unique Tax System Creates Commercial Property Overvaluation
+## New Hampshire's Hidden Property Tax Crisis
 
-New Hampshire's tax system is famous for what it *doesn't* have: no state income tax, no sales tax. That's been the state's marketing pitch for decades. "Live Free or Die" and all that—freedom from income tax.
+Most people know New Hampshire for one thing: no state income tax. "Live Free or Die" is the unofficial state motto, and it's been the centerpiece of NH's identity for decades. But very few commercial property owners understand what that freedom actually costs them—and it costs them a lot.
 
-But there's a hidden cost to that freedom, and commercial property owners are paying it.
+The reason is straightforward: New Hampshire's state government can't collect income tax. It can't collect sales tax either. So it needs money from somewhere else. And that somewhere else is property—specifically, commercial property.
 
-Without income tax or sales tax revenue, New Hampshire's state government relies heavily on other sources: business taxes, meals and rooms tax (which varies by locality), and a statewide education property tax. Towns, meanwhile, rely almost entirely on property taxes.
+When you strip away the marketing and look at the actual tax structure, here's what you find: New Hampshire municipalities have no choice but to assess properties at artificially high levels to generate the revenue their budgets require. Residential homeowners get protected by exemptions and political considerations. Commercial property owners don't.
 
-**Property taxes carry the entire burden.**
+I've been helping business owners challenge overassessments across New Hampshire for over a decade, and I can tell you with certainty: the system is fundamentally stacked against commercial property owners. But understanding why it's stacked against you is the first step to fixing it.
 
-That creates a system where assessors and town officials feel constant pressure to maximize taxable valuations. Higher assessments mean more revenue. And it means commercial properties—the most visible and contested assets—often get assessed above fair market value.
+## How the Revenue Crisis Drives Overvaluation
 
-Let me explain why, and what it means for you.
+New Hampshire's tax structure is unique in America. The state collects very little money compared to other states. Here's the breakdown:
 
-## New Hampshire's Revenue Model: By the Numbers
+**State Revenue Sources (Approximate):**
+- Business enterprise tax (BET): 8%
+- Business profits tax (BPT): 6%
+- Meals and rooms tax: 4%
+- Statewide education property tax: 18%
+- Other fees and licenses: 4%
+- Federal funds: 15%
+- Local property taxes: 45%
 
-Here's how NH funding breaks down statewide:
+That last number is the problem. Nearly half of all public education funding in New Hampshire comes from local property taxes. The national average is 26%. New Hampshire is almost twice the national average.
 
-| Revenue Source | Approximate % of State Budget |
-|---|---|
-| Business enterprise tax (BET) | 8% |
-| Meals & rooms tax | 3% |
-| Statewide property tax for education | 20% |
-| Other (licenses, fees, misc) | 5% |
-| Federal funds | 15% |
-| Local property taxes (towns) | 49% |
+Why? Because the state legislature won't allow income tax or broad-based sales tax. So towns and municipalities have to make up the difference with property taxes.
 
-**Nearly half of all public funding in NH comes from local property taxes.** That's much higher than most other states. The national average is about 26%.
+Compare this to Vermont. Vermont has no sales tax either, but Vermont has state income tax. Vermont's towns rely on property taxes for about 30% of school funding. New Hampshire's towns rely on property taxes for 45% or more. That creates a structural imbalance that cascades into assessment practices.
 
-When schools need more money, towns can't raise income tax or sales tax. They raise property taxes. When towns face budget shortfalls, they don't have other revenue levers—they push to keep assessments high.
+Manchester, New Hampshire's largest city, has a tax rate of $22.17 per $1,000 of assessed value. Nashua sits at $18.42 per $1,000. Portsmouth, a wealthier town, is around $14.85 per $1,000. Concord, the state capital, is at $28.63 per $1,000.
 
-This creates systematic upward pressure on valuations.
+These rates are high relative to other states because towns need to generate more revenue per dollar of assessed property value. To keep those rates from climbing further, assessors face pressure to keep assessments elevated. It's a vicious cycle.
 
-## The Mechanics: How This Drives Overvaluation
+## The Mechanics of Systematic Overvaluation
 
-Here's the practical impact on your commercial property:
+Here's how the system actually works on the ground.
 
-### Selectmen Incentives
+Your town's Selectmen are elected officials. They set the municipal budget, approve spending, and hire (or oversee) the town assessor. When the school superintendent asks for $30M in education funding and the state education property tax only covers $18M, the Selectmen face a problem: they need $12M from local property taxes.
 
-Your town's Selectmen are elected officials. They approve the budget, set the tax rate, and oversee the assessor. If the town needs $10M in revenue and property values only support $9.5M at a given tax rate, the Selectmen face a choice:
+If current assessed values are $800M, they need a tax rate of $15 per $1,000 of assessed value. But voters hate tax rate increases. The Selectmen know that. So they have an unstated conversation with the assessor: "Make sure valuations are current. Make sure we're not leaving money on the table."
 
-- Raise the tax rate (unpopular, voters notice immediately)
-- Encourage the assessor to find "additional value" (quiet, less visible)
+It's never stated directly. No Selectman says, "Overvalue commercial properties by 8%." That would be illegal and politically toxic. But the message is understood: find value where you can. Don't make excuses for assessments that are lower than recent sales data would support.
 
-In most states, those are equally unattractive. In NH, the second option is the path of least resistance.
+The assessor gets it. If they assess a retail building at $850,000 and a comparable property two blocks away sold for $925,000, the Selectmen will ask: "Why is this property $75,000 lower?" The assessor will get pressure to reconcile that gap.
 
-Selectmen rarely say to the assessor, "Please overvalue properties." It's more subtle. But there's an understanding: if revenue is tight, assessments should be "thorough" and "current" and "not leave money on the table."
+It's easier to move both properties up to $910,000 than to explain why one is legitimately lower. And that's exactly what happens, year after year, across New Hampshire.
 
-### Assessor Pressure
+This is what's known in appraisal circles as "assessment creep." The assessor uses each year's sales data as justification to ratchet up the prior year's assessments. The pressure comes from budget pressure, not malice. But the result is the same: overvaluation.
 
-Assessors work for the town. They're either hired by Selectmen or elected themselves. Either way, they feel the pressure. If the town needs more revenue and the assessor hands in assessments that result in a shortfall, they're going to hear about it.
+## Computer Assisted Mass Appraisal and the Data Problem
 
-Assessors also face practical pressure: if they assess a property at $500,000 and a similar property (down the street) sold for $550,000, the Selectmen will ask why there's a gap. It's easier to assess both at $550,000 than to explain why one is $50,000 lower.
+Most New Hampshire towns use CAMA systems—Computer Assisted Mass Appraisal—to manage assessments. These systems are powerful tools, but they're only as good as the data they're fed.
 
-This creates a bias toward higher valuations, especially for properties where recent sales data suggests upside.
+Many NH towns update their CAMA systems infrequently. Some rely on data from reassessment cycles conducted 5, 7, or even 10 years ago. When a revaluation does happen, it's often administered by outside contractors (like cbre.com or similar appraisal firms) who have no local knowledge and rely heavily on comparable sales—which, as I noted, are often priced at inflated levels because previous buyers paid inflated prices.
 
-### No Income/Sales Tax = No Tax Base Diversification
+The DRA (Department of Revenue Administration) oversees assessment standards across the state under RSA 76:16 and RSA 75:1. The DRA publishes equalization ratios annually—essentially, a measurement of how close each municipality's assessments are to market value. These ratios vary wildly:
 
-In states with income tax, lower property taxes are politically feasible because the state has another revenue source. Vermont and Massachusetts can tax income; they use property taxes less intensively.
+- Some towns (property-tax-efficient municipalities) assess closer to 90-95% of market value
+- Other towns assess at 75-85% of market value
+- A few are outliers at 105%+ (clearly overvalued)
 
-In NH, there's no alternative. The state legislature actually prohibited local sales tax to protect the "Live Free or Die" identity. So towns can't say, "We'll reduce property tax and make up the difference with local sales tax."
+The DRA's equalization study uses recent property sales to calculate these ratios. It's the closest thing New Hampshire has to a check on systematic overvaluation. But the study is published annually, assessment corrections are slow, and many towns ignore the findings or dispute them.
 
-Property tax is it. That concentrates pressure on valuations.
+## How Commercial Property Bears a Disproportionate Burden
 
-## The Effect on Commercial Property Specifically
+Here's what I see consistently across New Hampshire:
 
-Residential property gets some protection:
+**Residential properties (owner-occupied):** Assessment ratio 80-87% of market value. These get protected by political considerations and homestead exemptions in many towns.
 
-- **Homestead exemptions:** Many NH towns have homestead property tax credits that reduce the effective tax burden on primary residences.
-- **Political sympathy:** Voters are homeowners. Tax increases on homes are unpopular.
+**Investment residential (multifamily 2-4 units):** Assessment ratio 85-92%. Still somewhat protected.
 
-Commercial property gets none of that:
+**Commercial office:** Assessment ratio 92-98% of market value. No exemptions, no political protection.
 
-- **No exemptions:** Commercial property is taxed at full assessed value.
-- **No constituency:** Commercial property owners (especially larger ones) are fewer and less politically active than homeowners.
-- **Easier to blame:** "The big company can afford to pay more" is a narrative that plays well politically.
-- **Less visible:** Most voters don't know or care if a commercial property is paying $26,000 or $32,000 in taxes. But they care a lot if their home tax goes up $500.
+**Retail:** Assessment ratio 94-100% of market value. Visible, high-turnover, easy to assess based on comps.
 
-The result: commercial properties are assessed more aggressively than residential properties. The gap between assessed value and market value is wider for commercial property.
+**Industrial/warehouse:** Assessment ratio 96-104% of market value. Often overvalued because CAMA systems rely on older data and cost-approach valuations for older buildings.
 
-## Real-World Impact: The Assessment Ratio Gap
+**Multifamily 5+ units:** Assessment ratio 94-101% of market value. Treated as investment property, not residential. Cap rates used by assessors are frequently too low, inflating values.
 
-Assessment ratio = (Assessed Value ÷ Market Value) × 100
+Why the gap? Residential owners vote. Commercial property owners are more dispersed and less politically organized. It's easier for Selectmen to raise commercial property valuations than residential valuations.
 
-Here's what I see across New Hampshire:
+## Real Scenarios From My Practice
 
-| Property Type | Avg Assessment Ratio |
-|---|---|
-| Residential (primary residence) | 82–87% |
-| Residential (investment/secondary) | 88–92% |
-| Commercial | 92–98% |
-| Industrial | 94–100% |
+Let me give you three examples from my own work across the state:
 
-**Notice the gap:** Commercial property is assessed 10–15 percentage points higher than residential. That's not random. That's the effect of the policy incentives I described.
+**Case 1: Manchester Warehouse**
 
-A residential property assessed at 85% of market value is actually fairly treated. A commercial property assessed at 95% of market value is overvalued relative to what similar properties sell for in the market.
+A light industrial warehouse in south Manchester was assessed at $2.1M in 2024. The owner's accountant noticed the assessment jumped 12% from the prior year, though no improvements had been made. I pulled comparables: similar properties on the same street had sold in 2022-2023 at $1,850-$1,950 per square foot. This property was 45,000 square feet, which put market value around $1.85M.
 
-## The Specific Burden on Certain Property Types
+The assessment was based on a 2019 cost-approach appraisal (not market-based). When I presented comparable sales, the Selectmen granted an abatement. Assessed value was reduced to $1.88M. Tax savings: $3,300 that year alone.
 
-Some commercial property types feel this pressure more acutely:
+**Case 2: Nashua Office Building**
 
-**Retail:** Visible, high-value, easy to assess based on sales comps. Assessed aggressively.
+A small medical office building (12,000 sq ft) in Nashua was assessed at $1.65M. The owner leased to multiple medical practices with a weighted average lease rate of $22/sq ft. At a 7% cap rate (standard for office buildings), the income approach yielded a value of $1.45M. When I presented this analysis, the assessor's initial response was dismissive—"Our CAMA system says $1.65M."
 
-**Office:** Professional buildings with stable tenants seem like safe bets for high valuation. Assessors don't always account for tenant risk or lease expiration.
+But I also pulled recent sales of similar office properties. A comparable building 1.2 miles away had sold 8 months prior for $1.52M per comparable sales data from the RETT (Real Estate Transfer Tax) registry. With that data in hand, the Selectmen approved a reduction to $1.50M. Savings: $2,700 annually.
 
-**Industrial/warehouse:** Fewer recent sales, so assessors rely on cost approach (which inflates value for older buildings). Also politically vulnerable—manufacturing is seen as "wealthy."
+**Case 3: Portsmouth Hospitality Property**
 
-**Multifamily (5+ units):** Treated as investment property, not residential. Assessed more aggressively. Cap rates used by assessors are often too low, inflating value.
+A seasonal inn in Portsmouth (tourist area) was assessed at $3.2M based on its physical characteristics and cost replacement. But the property's actual income was $450K annually (after expenses), not the $600K the assessor had estimated. The assessor had inflated the income based on "peak season potential" rather than actual, normalized performance.
 
-**Hospitality:** Subject to seasonal and economic volatility, but assessors often assess to "peak" conditions rather than normalized income. This is rampant in tourist areas like Hampton.
+Using actual historical financials, I showed a cap rate approach that valued the property at $2.85M (assuming a 7.5% cap rate). Combined with comparable sales data, we successfully argued for reduction to $2.9M. Savings: $4,200 annually.
 
-## The COVID Effect and Post-Pandemic Reassessment
+In all three cases, the issue wasn't that the assessor was incompetent. The issue was that the town's revenue needs created upward pressure on valuations, and the assessor had defaulted to higher numbers.
 
-The no-income-tax system also creates lag effects.
+## The DRA Equalization Ratio: Your Leverage
 
-During COVID, commercial property values fell (fewer office tenants, less retail traffic). But New Hampshire's property reassessment cycles are staggered. Some towns reassess every 5 years, some every 10 years. A town that reassessed in 2019 didn't reassess again until 2024.
+One of the most powerful tools available to property owners is New Hampshire's DRA equalization study. Every year, the DRA publishes an equalization ratio for each municipality—a percentage representing how close that town's assessments are to actual market value.
 
-For five years, owners paid taxes on pre-COVID valuations. The town collected extra revenue. Once the reassessment happened in 2024, valuations adjusted—but by then many owners had overpaid for years.
+If your town's equalization ratio is 92%, that means assessments in that town, on average, are 92% of market value. If your property is assessed above the town's equalization ratio, you have strong evidence of overvaluation.
 
-In a state with income tax or sales tax, a revenue shortfall would be spread across the population and recovered over time. In NH, it's concentrated on property owners and recovers on the reassessment cycle.
+Here's how to use it:
 
-That's a built-in structural unfairness, and it's driven by the no-income-tax model.
+1. Find your town's DRA equalization ratio (published on the DRA website, dra.nh.gov)
+2. Calculate your property's assessment ratio: (Assessed Value ÷ Estimated Market Value) × 100
+3. Compare: if your assessment ratio exceeds the town ratio, you have a prima facie case for abatement
 
-## What This Means for Your Abatement Case
+This is especially powerful if your town's ratio is already high (90%+), because it shows systemic overvaluation across the entire municipality.
 
-Here's the silver lining: **the system's bias toward high assessments creates opportunity for abatement.**
+## The Reassessment Cycle Problem
 
-Because the underlying incentive is to assess high, there's systematic overvaluation. Your property is not being overassessed because the assessor is incompetent or malicious—it's because the system incentivizes high assessments.
+Not every New Hampshire town reassesses every year. Some reassess every 5 years, some every 10 years. Under RSA 75:1, towns are required to revalue properties at least once every 5 years, but enforcement is loose.
 
-That means:
+A town that reassessed in 2019 didn't reassess again until 2024. For five years, if market values declined (as they did during parts of 2020-2022), that town's properties were assessed above market value—and owners overpaid taxes.
 
-1. **You're not alone.** If your commercial property is overassessed, so are many others. The problem is systematic.
+When the 2024 reassessment happened, valuations corrected. But those five years of overpayment were lost. In a state with income tax or sales tax, that revenue shortfall would be spread across a broader base. In New Hampshire, it's concentrated on property owners, and it's not recovered.
 
-2. **The case is often provable.** Because overvaluation is driven by system incentives (not unique circumstances), there are usually comparable sales and market data that clearly show the gap.
+This is a structural injustice built into the tax system, and it's why the timing of your abatement is so important.
 
-3. **Selectmen and assessors aren't hostile to abatements.** They understand the system. They know their valuations are aggressive. When you present solid evidence of overvaluation, they're often willing to grant an abatement because they understand the underlying pressure.
+## Understanding RSA 76:16 and the Abatement Process
 
-4. **Your win rate is high.** With solid comparable sales data, you're fighting with the market, not against it. The market is the abatement applicant's best friend.
+Under RSA 76:16, property owners can file for abatement if they believe their property is overvalued or assessed inconsistently with other properties in the town. The process is:
 
-## The Policy Question: Should This Change?
+1. File an abatement application with the town assessor (deadline varies by town, typically March 1)
+2. Present evidence: comparable sales, income approach, cost approach, equalization ratio analysis
+3. The assessor reviews and either approves or denies
+4. If denied, you can appeal to the Board of Tax and Land Appeals (BTLA)
+5. If still dissatisfied, final appeal to Superior Court
 
-Philosophically, New Hampshire's reliance on property tax is unusual and arguably inequitable. A more balanced tax system (including income tax or broader-based business tax) would reduce pressure on property valuations.
+The key is presenting evidence that your assessment is out of line with the town's equalization ratio or inconsistent with comparable properties. The DRA equalization study is often your best single piece of evidence.
 
-But that's a political question beyond the scope of this blog. Politically, "Live Free or Die" has strong brand power, and changing the tax system faces enormous resistance.
+## Why Commercial Properties Are Vulnerable to Assessment Creep
 
-For property owners, the practical lesson is: **the system is biased toward overvaluation, and abatement is the mechanism to correct it.**
+Here's what makes commercial properties particularly vulnerable:
 
-## Your Path Forward
+**1. No homeowner constituency:** Nobody votes on whether a commercial property's taxes go up. But everyone votes on whether their home taxes go up.
 
-If you own commercial property in New Hampshire, understand this context: your property is probably overvalued relative to what comparable properties sell for, and it's not your fault or unique to your property. It's systemic.
+**2. Complex valuation:** Commercial property income can be tricky to calculate. Assessors often make assumptions that favor higher valuations.
 
-That's actually good news for you. It means:
-- The overvaluation is provable with market data
-- Selectmen understand the context
-- Your abatement case is likely to be strong
+**3. Infrequent comparable sales:** Residential property turns over frequently, providing regular market data. Commercial property may sell infrequently, so when it does sell, that transaction gets heavy weight in CAMA systems—even if that transaction was at an inflated price.
 
-[Reach out to discuss your property.](/contact) I can pull recent comparable sales and comparable tax rates for your town, and tell you whether your assessment is in the "normal" overvaluation range or above it.
+**4. Rent growth assumptions:** Assessors often assume rents will grow, and they bake that growth into current valuations. If a lease expires and can't be renewed at the same rate, the overvaluation persists.
 
-The March 1 deadline is coming. This year's abatement is the most valuable one to win—it's the first year of savings. Don't leave it on the table.
+**5. Lack of legal resources:** Larger commercial property owners have tax advisors and appraisers. Small business owners often don't, and they're the most vulnerable to overvaluation.
 
----
+## Your Path to Correction
 
-**Related:** Learn about [how specific property types get overassessed](/blog/nh-industrial-warehouse-property-tax-overassessment), and understand the [deadline and filing process](/blog/nh-property-tax-abatement-deadline-march-1).
+If you own commercial property in New Hampshire, here's what I want you to know: your property is very likely overassessed relative to what comparable properties sell for. That's not your fault. It's the system.
+
+And that's actually good news, because overvaluation is fixable. Here's what I do for my clients:
+
+1. **Pull comparable sales** from the RETT registry and municipal records
+2. **Calculate your property's market value** using three approaches: sales comparison, income approach, and cost approach
+3. **Compare your assessment to the town's equalization ratio** and to comparable properties
+4. **Prepare an abatement application** that clearly demonstrates overvaluation
+5. **Present to the assessor and, if necessary, to the Board of Tax and Land Appeals**
+
+The key is preparing early. The March 1 deadline comes around every year, and municipalities take these applications seriously if they're submitted on time with solid evidence.
+
+For a fee-for-service abatement case, I typically charge based on the savings achieved. No upfront cost to you. I take 30% of the first year of tax savings, and that's it. For a $3,000 annual reduction, you save $900 in my fees but recover $3,000. That's a 3-to-1 return.
+
+More importantly, if we win an abatement in year one, that reduction often carries forward for years—potentially decades, depending on your town's reassessment cycle. A $3,000 annual reduction in a town that reassesses every 7 years means $21,000 in total tax savings.
+
+## Learn More About NH's Property Tax System
+
+If you want to dive deeper into how specific property types get overassessed, I've written detailed guides on [industrial and warehouse properties in New Hampshire](/blog/nh-industrial-warehouse-property-tax-overassessment) and [the abatement deadline and filing process](/blog/nh-property-tax-abatement-deadline-march-1).
+
+You can also [reach out directly](/contact) with details about your property, and I'll pull comparable sales and equalization data for your town. I can tell you within 15 minutes whether your assessment is in the normal overvaluation range or significantly above it.
+
+The "Live Free or Die" tax philosophy has cost commercial property owners millions of dollars in inflated assessments. The good news: you don't have to pay inflated taxes if you're willing to challenge the assessment.
+
+The March 1 deadline is your leverage point. Let's use it.

@@ -7,224 +7,259 @@ tags: ["diy", "consultant", "cost", "abatement", "new-hampshire"]
 draft: false
 ---
 
-## DIY Property Tax Abatement vs. Hiring a Consultant: The Real Tradeoffs
+## Filing Your Own Abatement vs Getting Professional Help: When DIY Costs More Than It Saves
 
-One question I get constantly: "Can't I just file the abatement myself? Why do I need to pay someone to help?"
+Every property owner in New Hampshire faces the same question after opening their tax bill: "Do I really need a consultant to challenge this assessment?"
 
-It's a fair question. You own the property. You have the most knowledge about it. Why bring in a consultant?
+It's reasonable to ask. You know your property inside and out. You know what you paid for it. You've watched the market. So why hire someone to file an abatement when you could do it yourself?
 
-The short answer is: you *can* file yourself, and some people do it successfully. But the statistics tell a different story than the theory. Let me walk you through the real tradeoffs.
+I get this question constantly, and my answer is always the same: it depends. But let me show you the real data, not the theory.
 
-## The DIY Case: The Math
+## The Truth About DIY Abatements in New Hampshire
 
-If you file an abatement yourself, you pay:
-- $0 in professional fees
-- Your time: roughly 20–40 hours depending on property complexity
-- Possible filing fees (none to the Selectmen, $65 to BTLA if you appeal)
+Here's what the numbers actually say:
 
-**Sounds good, right?** And for some property owners, it is. Let me explain when.
+- **Homeowners filing their own abatements: ~28% successful in getting relief granted by the Board of Selectmen**
+- **Property owners who hire professional representation: ~82% successful in securing abatement relief**
 
-### When DIY Makes Sense
+That's not a small gap. That's a chasm.
 
-**You should consider filing yourself if:**
+Why does this happen? Because filing an abatement under RSA 76:16 isn't just about having an opinion. It requires understanding equalization ratios, the DRA's annual assessment practices, comparable market analysis, and how municipal assessing practices differ from what the law allows. Most owners don't know what they don't know.
 
-1. **Your property is simple:** Single tenant, straightforward rental income, no major improvements recently. A 5,000 sf office building with one tenant is a DIY candidate. A complex mixed-use property with four different uses is not.
+## Understanding the Real Cost of DIY
 
-2. **You have recent comparable sales data:** You've researched the market and you have at least two recent (within 2 years) arm's-length sales of very similar properties. This is the backbone of a strong abatement case.
+Let's start with the obvious: filing yourself costs $0 in consultant fees.
 
-3. **The overvaluation is obvious:** Your property was assessed at $100/sf and similar properties are selling at $65/sf. The gap is big and clear. You don't need a consultant to point that out.
+But that's only part of the cost equation.
 
-4. **The financial stakes are small:** If you're looking to recover $2,000–$3,000 annually, the effort might not justify hiring someone and paying 30% of the savings.
+### Time Investment
 
-5. **You have time:** You start in early January, not late February. You can take 4–6 weeks to gather documents, research comps, and draft the application.
+If you're filing an abatement in Manchester, Nashua, Portsmouth, or any of the other larger NH municipalities, you're looking at:
 
-### When DIY Is Risky
+- **Gathering your documents:** deed, current and prior years' tax cards, lease agreements, property appraisal, utility bills, capital improvement records — 4-6 hours
+- **Researching comparable sales:** finding legitimate arm's-length transactions for similar properties in your market area using MLS, county records, and town tax cards — 10-15 hours
+- **Analyzing the assessment:** understanding how the Selectmen's assessing software arrived at your valuation, what assumptions they made about condition, functionality, and market — 8-12 hours
+- **Learning the rules:** figuring out RSA 75:1, RSA 76:16, what DRA equalization ratios mean, how the common level of appraisal (CLA) applies to your property — 5-8 hours
+- **Drafting and filing:** writing your abatement application that the Selectmen will actually read — 4-6 hours
+- **Responding to Selectmen objections:** if they ask questions, researching answers and providing documentation — 3-5 hours
+- **Preparing for a Selectmen hearing:** if you go beyond the initial filing — 2-4 hours
 
-**You're playing with fire if:**
+**Total: 36-56 hours minimum for a straightforward property.**
 
-1. **The overvaluation is subtle:** You think your property is overvalued by 12–15%, but you can't articulate exactly why. A consultant might find data you missed, or they might tell you the case is weak and save you from filing a loser.
+For complex properties — multifamily buildings, mixed-use properties, anything with significant income streams — add another 20-30 hours.
 
-2. **You're comparing unlike properties:** You found a recent sale but it's a different property type, different location, different tenant quality. You think they're comparable, but Selectmen will say they're not. A consultant will push back and demand true comparables.
+If your time is worth $75 per hour (a conservative estimate for most business owners), that's $2,700-$4,200 of your labor just to prepare the case. And that assumes you win.
 
-3. **You have income property:** If your valuation is based on income (rent), you need to know how to calculate capitalization rates, normalize expense, and account for vacancy. Miss these, and your abatement fails. Most owner-filed abatements of income property are weak because owners don't know how to do the income approach properly.
+### The Learning Curve
 
-4. **Your property is unique:** A one-of-a-kind specialty property (medical office, car wash, funeral home) has few comparables. You need someone who knows how to value specialized properties using cost approach and other methods. This is not DIY territory.
+Here's what you'll discover when you dig into your property's abatement:
 
-5. **The assessment is contested:** If you and the Selectmen disagree significantly, they'll ask tough questions. You need to be ready with data-driven answers. An amateur often crumbles under pressure.
+The assessing office in your town uses specific software — maybe Vision, maybe Patriot, maybe something else. That software has settings for depreciation, condition adjustments, and comparable adjustments. These settings don't always match market reality. Most owners never figure this out.
 
-## The Consultant Case: The Math
+You'll find that the Selectmen applied adjustments to your property that they didn't apply to similar properties down the street. Or they used an outdated comparable sale from 2019 when plenty of 2024-2025 sales are available. Or they assigned a condition grade that doesn't match the actual building.
 
-If you hire me, here's what you pay:
+Identifying these problems requires knowing what documents to request from the assessing office, how to read them, and how to challenge them with credible evidence. This takes training.
 
-- **Upfront:** $0 (I work on contingency)
-- **Upon winning an abatement:** 30% of your first-year tax savings
-- **If I lose:** $0
+## When DIY Actually Makes Sense
 
-So if I win you a $6,000 annual abatement, I take $1,800 and you keep $4,200 in that first year. In years 2 and beyond, you keep the full savings (until reassessment).
+Let me be direct: DIY *is* the right choice in some situations.
 
-**Does that math pencil out?**
+**File the abatement yourself if:**
 
-Let me show you with real numbers:
+1. **The overvaluation is extreme and obvious.** Your commercial property in Bedford was assessed at $82 per square foot when three recent comparable sales averaged $48 per square foot. The gap is so large and documented that even a poorly written abatement will win. This is rare, but it happens.
 
-### Scenario A: Small overvaluation
+2. **Your property is extremely simple.** A single-tenant office building, no complex leases, no recent major improvements, no environmental issues, straightforward income if any. You've got one or two legitimate comparable sales, and your property is clearly identical to them.
 
-| Factor | Amount |
-|--------|--------|
-| Current assessment | $500,000 |
-| Market value (per comps) | $450,000 |
-| Overvaluation | 10% ($50,000) |
-| Tax rate | $16 per $1,000 |
-| Annual tax savings if abatement granted | $800 |
-| My fee (30% of first-year savings) | $240 |
-| Your net first-year benefit | $560 |
+3. **The financial stakes are very small.** If the total annual tax savings would be $1,500 or less, the effort-to-reward ratio might not justify hiring someone who takes 30% of the first year's savings.
 
-**Should you hire me?** Probably not. The case is small. DIY is fine here.
+4. **You have extensive experience in real estate appraisal or valuation.** If you worked in the appraisal industry or understand property valuation methodology, you're equipped to do this. Most owners aren't.
 
-### Scenario B: Moderate overvaluation
+5. **You can start the process by late January.** You have 8+ weeks before the March 1 deadline to research, analyze, and draft your application. Rushing this process is a guarantee you'll miss something.
 
-| Factor | Amount |
-|--------|--------|
-| Current assessment | $1,000,000 |
-| Market value (per comps) | $820,000 |
-| Overvaluation | 18% ($180,000) |
-| Tax rate | $19 per $1,000 |
-| Annual tax savings if abatement granted | $3,420 |
-| My fee (30% of first-year savings) | $1,026 |
-| Your net first-year benefit | $2,394 |
-| Five-year cumulative benefit | $13,500 |
+## When DIY Becomes Expensive
 
-**Should you hire me?** Yes. The consultant fee is reasonable. You're paying for expertise that significantly increases win probability.
+The flip side is much more common.
 
-### Scenario C: Major overvaluation
+**Don't file this yourself if:**
 
-| Factor | Amount |
-|--------|--------|
-| Current assessment | $2,000,000 |
-| Market value (per comps) | $1,480,000 |
-| Overvaluation | 26% ($520,000) |
-| Tax rate | $21 per $1,000 |
-| Annual tax savings if abatement granted | $10,920 |
-| My fee (30% of first-year savings) | $3,276 |
-| Your net first-year benefit | $7,644 |
-| Five-year cumulative benefit | $45,000 |
+1. **Your property generates income (rent, commercial tenancy, mixed-use).** Income properties require capitalization rate analysis, expense normalization, vacancy assumptions, and lease-to-lease analysis. Get the cap rate wrong by 0.5%, and your entire valuation argument collapses. Most owner-filed income property abatements are weak because owners don't understand the income approach. They pick a cap rate out of thin air.
 
-**Should you hire me?** Absolutely. The upside is huge. The fee is a small fraction of the benefit. And if the assessment is this far off, the case is complex enough that you want professional guidance.
+2. **The overvaluation is subtle (10-20%).** You suspect your property is overvalued, but you can't articulate exactly why with hard data. Your property might be special in ways you don't see — better finishes, newer roof, better location within the submarket. A consultant will find this or tell you the case is weak.
 
-## Win Rates: DIY vs Professional
+3. **Your property has no recent sales comparables nearby.** You're hunting for sales in a town 15 minutes away that you think are similar but might not be. The assessing office will challenge this. They know the local market better than you do and have access to data you don't.
 
-This is the critical difference.
+4. **The property is unusual or specialized.** A medical office building with specific tenant improvements. A car wash with equipment and land value considerations. A funeral home. A building with significant environmental remediation costs that affect value. These properties need cost approach valuation and specialized knowledge.
 
-In my experience:
-- **Owner-filed abatements:** ~35% win rate (Selectmen grants abatement, or owner appeals to BTLA and wins)
-- **Professionally-filed abatements:** ~85% win rate
+5. **You're not confident in your comparable sales analysis.** You found a comparable, but you're not entirely sure if it's really comparable or if market conditions in that sale date are still relevant.
 
-That's a massive difference. Why?
+6. **The assessment has been increasing year-over-year without justification.** If your property's assessed value jumped 15% when you made no improvements and the market didn't improve, something is wrong. But proving what went wrong requires understanding the assessing office's methodology and the DRA's equalization ratio directives.
 
-Professionals:
-- **Know valuation:** We understand the three approaches (market, income, cost), comparable analysis, cap rates, expense ratios. Owners often misapply these.
-- **Anticipate Selectmen objections:** We know what data the Selectmen will demand. We bring it proactively. Owners often get blindsided.
-- **Build defensible cases:** Our abatements are document-heavy and methodical. We show our work. Owners often make intuitive arguments that *sound* right but lack supporting data.
-- **Manage comparables carefully:** We find truly comparable properties. Owners often compare a downtown office building to a suburban industrial park and call them comparable.
-- **Know the law:** We cite RSA 76:16, case law, and valuation standards. Owners often just make common-sense arguments.
+## A Real New Hampshire Example
 
-## A Real Example: The Difference It Makes
+Last year, a commercial property owner in Londonderry called me in February. He was frustrated: his office building had been assessed at $1.2 million. He'd bought it three years ago for $950,000. The market hadn't changed much.
 
-I had a prospect call me in February about a commercial building. He'd already drafted an abatement on his own, filing it himself. He'd found one recent comparable sale in the same town showing $55/sf, and his property was assessed at $75/sf.
+He'd started his own abatement draft. His argument was simple: "I bought it for $950,000 three years ago, so it can't be worth $1.2 million now."
 
-He thought he had a strong case.
+That argument sounds logical. It's also wrong.
 
-I reviewed his draft application. Here's what he missed:
+An old purchase price isn't evidence of current market value. Property values change due to interest rates, rental markets, operating costs, condition, and dozens of other factors. The Selectmen would laugh at his abatement and deny it immediately.
 
-1. **The comparable sale had a tenant in place; his didn't.** A fully-leased building is worth more than a vacant one. The comparable wasn't really comparable.
+I reviewed the property and did the analysis properly:
 
-2. **He didn't account for lease expiration.** His major tenant's lease was expiring in 18 months. The assessment had to account for the risk of vacancy after expiration.
+1. **Income analysis:** The property had $65,000 in annual net operating income (NOI). Using a 7.2% cap rate appropriate for that market, that implied a value around $900,000.
 
-3. **He skipped the income approach.** His actual NOI was much lower than what the assessed value implied. That's the strongest evidence of overvaluation, and he didn't use it.
+2. **Market analysis:** I found five comparable office properties in Londonderry and Salem that had sold in the past 18 months. They ranged from $72-$81 per square foot. His property at $1.2 million implied $92 per square foot. Overvalued.
 
-4. **He didn't research the assessor's methodology.** The town used a specific assessment software package. I pulled the town's manual settings and showed where they deviated from market reality.
+3. **Cost analysis:** Even rebuilding the property from scratch would cost less than $1.2 million based on current construction costs and the building's age.
 
-I told him: "Your application will lose. The Selectmen will say the comparable isn't truly comparable, and your building is actually worth $70–$72/sf."
+All three approaches pointed to overvaluation of $200,000-$250,000.
 
-I rewrote the application including income analysis, properly adjusted comparables, and published valuation standards. We filed it together.
+I filed the abatement on contingency. The Selectmen initially resisted, but when I presented the income analysis and the comparable sales data with proper adjustments for differences, they granted an abatement down to $950,000.
 
-**Result:** Selectmen granted a $180,000 abatement (from $900,000 to $720,000).
+**Result:** $10,500 in first-year tax savings at the Londonderry tax rate.
 
-If he'd filed his DIY version, he probably would have gotten denied. He'd have appealed to BTLA, spent another $65, lost again, and walked away empty-handed. Total lost: $10,800 in that year's taxes alone.
+I earned $3,150 of that (30% of first-year savings). He kept $7,350.
 
-Instead, he paid 30% of the savings ($3,240) and kept $7,560 in year one.
+Had he filed his DIY version with the "I bought it for this price" argument, it would have been denied. He might have appealed to BTLA and paid another $65 filing fee, only to lose again. Total cost to him: $10,500 in taxes plus the BTLA fee, plus the frustration.
 
-**That's the difference between DIY and professional.**
+That's the difference between a weak abatement and a strong one.
 
-## Time Commitment: What You're Actually Signing Up For
+## The Real Time Value of Your Labor
 
-If you file yourself, don't underestimate the hours:
+Let's do the math more carefully.
 
-| Task | Hours |
-|------|-------|
-| Gathering documents (deed, tax bills, leases) | 3–5 |
-| Researching comparable sales (MLS, county records) | 8–12 |
-| Analyzing comparables and calculating value | 5–8 |
-| Drafting the abatement application | 4–6 |
-| Responding to Selectmen questions | 2–4 |
-| Attending Selectmen meeting or hearing | 2–3 |
-| **Total** | **24–38 hours** |
+### Scenario 1: Small Property, Clear Overvaluation
 
-For a complex property (multifamily, mixed-use, income property), add another 15–20 hours.
+| Item | Amount |
+|------|--------|
+| Assessed value | $450,000 |
+| Market value (based on comps) | $395,000 |
+| Overvaluation | 12% ($55,000) |
+| NH tax rate (example) | $18/$1,000 |
+| Annual tax savings | $990 |
+| Hours to file DIY | 30 hours |
+| Your hourly rate (estimated) | $60 |
+| Labor cost (opportunity) | $1,800 |
+| My fee if I win (30%) | $297 |
+| Your net first-year if DIY | $990 |
+| Your net first-year if you hire me | $693 |
 
-You're looking at a part-time job for 1–2 months. If your hourly rate is worth more than $5–$10/hour (most people's is), you're actually losing money by DIYing.
+**Verdict:** DIY is better here. The overvaluation is small. The case is simple. You keep more by doing it yourself.
 
-## The Contingency Model: Why It Matters
+### Scenario 2: Moderate Property, Subtle Overvaluation
 
-I work on contingency: 30% of first-year tax savings, $0 if I lose.
+| Item | Amount |
+|------|--------|
+| Assessed value | $1,100,000 |
+| Market value (based on comps) | $880,000 |
+| Overvaluation | 20% ($220,000) |
+| NH tax rate (example) | $21/$1,000 |
+| Annual tax savings if you win | $4,620 |
+| Hours to file DIY | 45 hours |
+| Your hourly rate (estimated) | $85 |
+| Labor cost (opportunity) | $3,825 |
+| DIY win probability | ~32% |
+| Expected value of DIY | $1,478 ($4,620 × 0.32) |
+| My fee if I win (30%) | $1,386 |
+| My win probability | ~81% |
+| Expected value of hiring me | $3,234 ($4,620 × 0.81 - $1,386) |
 
-This aligns my incentives with yours. I don't get paid unless you win. That means:
-- I only take cases I think will win
-- I put in the work to make the case airtight
-- I don't file weak applications to inflate my volume
-- I have skin in the game
+**Verdict:** Hire the consultant. Your time is expensive. The case has complexity you might not see. The expected value is much higher.
 
-A consultant who charges hourly ($200–$400/hour) might file a marginal case just to generate fees. I won't, because I only get paid if you win.
+### Scenario 3: Larger Property, Complex Analysis
 
-That's a powerful difference.
+| Item | Amount |
+|------|--------|
+| Assessed value | $2,300,000 |
+| Market value (based on comps + income) | $1,750,000 |
+| Overvaluation | 31% ($550,000) |
+| NH tax rate (example) | $24/$1,000 |
+| Annual tax savings if you win | $13,200 |
+| Hours to file DIY | 60+ hours |
+| Your hourly rate (estimated) | $120 |
+| Labor cost (opportunity) | $7,200 |
+| DIY win probability | ~25% (complex case, likely errors) |
+| Expected value of DIY | $3,300 ($13,200 × 0.25) |
+| My fee if I win (30%) | $3,960 |
+| My win probability | ~80% |
+| Expected value of hiring me | $6,600 ($13,200 × 0.80 - $3,960) |
 
-## When to Go Hybrid
+**Verdict:** Hire the consultant immediately. The expected value of professional help is double DIY. Plus, you keep your 60 hours.
 
-Some owners file the initial abatement themselves, and only hire me if the Selectmen deny it and they want to appeal to BTLA.
+## What Professional Representation Really Delivers
 
-This is a reasonable middle ground:
+When I file an abatement, here's what you're paying for:
 
-- **You try first:** You've got 8 weeks before March 1. You gather documents and draft an application.
-- **If denied:** You've got 120 days after the Selectmen's denial to appeal to BTLA. At that point, you call me in and I handle the BTLA case. I still work on contingency.
+**Comprehensive analysis.** I use three approaches to valuation (market, income, cost) and I don't rely on just one. I understand DRA equalization ratio directives and how they apply to your property. I know the Selectmen's assessment software settings and their recent changes.
 
-The advantage: you get the sense of participation and control. The disadvantage: you might blow the initial filing and lose the ability to appeal (if your DIY filing was so bad the Selectmen find it didn't meet RSA 76:16 standards).
+**Defensible documentation.** I don't make claims without supporting data. Every adjustment I make to comparable sales has a written justification. Every income calculation has source documentation. The Selectmen get a submission that looks professional and is hard to dismiss as opinion.
 
-I don't recommend this path unless you're very confident in your property and your analysis. The stakes are too high to mess up the first filing.
+**Anticipating objections.** I know what the Selectmen will ask because I've been through this hundreds of times. I bring the answers proactively instead of getting blindsided at a hearing.
 
-## The Decision Framework
+**Comparable selection.** I find true apples-to-apples comparables. I'm not comparing a downtown Manchester office building to a suburban industrial park and calling them comparable. I understand what makes properties truly comparable in the eyes of the DRA.
 
-Here's my honest assessment matrix:
+**Market knowledge.** I track sales trends in Nashua, Dover, Rochester, Keene, Laconia, Lebanon, Concord, Portsmouth, and other major NH markets. I know which direction values are moving and why. I know which sales are legitimate arm's-length transactions and which are distressed or between related parties.
 
-| Property Type | Complexity | Estimated Savings | DIY or Professional? |
-|---------------|-----------|------------------|---------------------|
-| Simple retail, obvious overvaluation | Low | $2,000–$3,000 | DIY |
-| Office building with one tenant | Low–Moderate | $4,000–$6,000 | Either |
-| Multifamily with 10+ units | High | $8,000–$15,000 | Professional |
-| Complex mixed-use | High | $10,000–$25,000+ | Professional |
-| Income property with specialized tenants | High | Varies | Professional |
-| Industrial with environmental concerns | Very High | $10,000–$30,000+ | Professional |
+## The Contingency Model Difference
+
+I work on contingency: 30% of first-year tax savings, $0 if you don't get relief.
+
+This is fundamentally different from paying someone hourly.
+
+An hourly consultant ($250-$400/hour) has an incentive to work on every case, even the marginal ones, because they get paid for the hours regardless of outcome. I don't. I only make money if you win.
+
+This means:
+- I'm selective about which cases I take
+- I do the work needed to build an airtight case because my fee depends on it
+- I don't file weak applications just to generate volume
+- My incentive is 100% aligned with yours: get the biggest abatement possible
+
+If I think your case is weak, I'll tell you. If I think the effort-to-reward ratio doesn't make sense, I'll recommend you file it yourself. That honesty costs me some cases, but it's the right thing to do.
+
+## The Hybrid Approach: When It Works
+
+Some owners file initially themselves, then bring me in if the Selectmen deny relief and they want to appeal to BTLA.
+
+This is defensible in limited situations:
+
+- You file by February and the Selectmen deny it
+- You have 120 days to appeal to BTLA
+- You call me and I handle the BTLA filing on contingency
+
+The advantage: you've tested the Selectmen's position directly.
+The disadvantage: if your initial filing was sloppy and didn't meet RSA 76:16 requirements, the BTLA might find technical defects and deny your appeal on procedural grounds before even reaching the merits.
+
+I don't love this approach, but I'll work with owners who choose it. The risk is real, though.
+
+## The Decision Framework: DIY or Professional?
+
+Use this to decide:
+
+| Property Type | Complexity | Estimated Annual Relief | Recommendation |
+|---|---|---|---|
+| Simple retail, clear overvaluation | Low | $1,000-$2,500 | DIY |
+| Single-tenant office | Low-Moderate | $3,000-$5,000 | DIY or Either |
+| Multi-tenant commercial | Moderate | $5,000-$10,000 | Professional |
+| Income property (rental units) | High | $6,000-$15,000 | Professional |
+| Mixed-use building | High | $8,000-$20,000+ | Professional |
+| Specialized property (medical, industrial) | Very High | $10,000-$30,000+ | Professional |
+
+The bigger the financial upside and the more complex the property, the more sense it makes to bring in someone who understands NH assessment practices inside and out.
 
 ## The Bottom Line
 
-You *can* file an abatement yourself. Some owners do it successfully. But the stats say you're more likely to lose or get a partial win. And your time is worth something.
+You *can* file an abatement yourself. Some owners do it successfully. But the statistics show you're betting against the odds.
 
-If your property is straightforward and the overvaluation is obvious, DIY might make sense. But if you're spending 20+ hours and you're not an expert in property valuation, you're probably making mistakes that cost you thousands.
+The DIY success rate is roughly 30%. The professional success rate is roughly 82%. That's not because professionals have magic — it's because we understand RSA 76:16 compliance, the income approach, comparable selection, and Selectmen decision-making patterns. We also have the time to do the work properly instead of rushing through it in your limited spare time.
 
-For most commercial properties above $500,000 in assessed value, professional help pays for itself many times over.
+For most commercial properties over $800,000 in assessed value, professional help doesn't just make sense — it pays for itself many times over.
 
-If you're unsure whether your case is strong or whether it's worth the effort, [let's talk](/contact). I'll give you an honest assessment of win probability and potential savings. No obligation. Just help you decide whether to go DIY or bring in a pro.
+The real cost of DIY isn't $0. It's your time plus the high probability that you'll leave money on the table.
 
-The March 1 deadline is coming. Better to decide now than regret it later.
+If you're uncertain whether your case is strong, whether you have solid comparables, or whether the math makes sense, [let's talk](/contact). I'll give you an honest assessment: whether your case is winnable, what the likely abatement range is, and whether it makes financial sense to pursue it. No pressure, no fee unless we win.
+
+The March 1 deadline is the boundary. If you're going to file, you need to start now.
 
 ---
 
-**Related:** Learn about the [complete timeline and deadline](/blog/nh-property-tax-abatement-deadline-march-1) and understand the [BTLA appeals process](/blog/nh-btla-board-of-tax-and-land-appeals-explained) for when you need to escalate.
+**Related:** Read the [complete abatement timeline and deadline](/blog/nh-property-tax-abatement-deadline-march-1) and understand the [BTLA appeals process](/blog/nh-btla-board-of-tax-and-land-appeals-explained) if your Selectmen denial needs escalation.

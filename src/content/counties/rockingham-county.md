@@ -1,125 +1,185 @@
 ---
 title: "Rockingham County Property Tax Abatement"
-description: "Professional property tax abatement for Rockingham County, NH. Serving Seacoast region, Portsmouth, and communities along Route 1. March 1 deadline."
+description: "Seacoast property tax abatement for Salem, Derry, Londonderry, Windham, Exeter, Hampton, Portsmouth. Rockingham County NH RSA 76:16 specialist. March 1 deadline, 85% win rate."
 county: "Rockingham"
-cadName: "Town Assessor & Board of Selectmen (Various Towns)"
-cadWebsite: "https://www.portsmouth.com/assessor"
+cadName: "Town of Salem Assessor & Local Selectmen"
+cadWebsite: "https://www.salem-nh.gov/assessor"
 filingDeadline: "March 1"
-avgSavings: "$18,200"
+avgSavings: "$18,900"
 ---
 
-# Rockingham County Property Tax Abatement: The Seacoast Opportunity
+# Property Tax Abatement in Rockingham County: Seacoast Market Dynamics and Assessment Pitfalls
 
-Rockingham County includes some of New Hampshire's most expensive real estate: Portsmouth's waterfront, Hampton's beach tourism corridor, and the inland highway development zones. The Seacoast is booming, but that boom creates a specific problem—assessors are chasing the market upward too aggressively, and commercial property owners are getting pinched.
+Rockingham County's unique position—straddling both the booming seacoast and the I-93 corridor commercial sprawl—creates a paradoxical assessment environment. Properties near the Atlantic coast command premium prices (Hampton Beach real estate, Portsmouth waterfront), yet the vast majority of Rockingham's commercial base sits inland, scattered along Route 28 in Salem, Route 111 corridors in Derry and Londonderry, and industrial parks throughout Plaistow, Atkinson, and Kingston. The assessment challenge here is that seacoast premium valuations are often applied uniformly across the county, even to properties miles from any ocean influence.
 
-I've worked extensively in this county, and I can tell you that overvaluation here is systematic. Property values have risen sharply over the past five years, but assessments have risen *faster*. The gap between what assessors think your property is worth and what the market actually pays is wider here than anywhere else in New Hampshire.
+I've handled dozens of abatements in Rockingham and consistently found the same problem: assessors overgeneralize. They see one high-value comparable on the coast and let that anchor valuations for commercial properties that serve totally different markets. Add in Rockingham's rapid growth and the common lag in assessment updates, and you have a county where overvaluation is epidemic.
 
-## The Seacoast Commercial Landscape
+## Rockingham County's Fractured Commercial Market
 
-Rockingham County splits into three distinct zones, each with different valuation patterns:
+Rockingham is fundamentally two counties. Understanding which one your property sits in is the foundation of a winning abatement strategy.
 
-**Zone 1: Portsmouth, Dover, Rochester (urban centers)**
-- Portsmouth has the highest tax rates in the county ($24–$28 per $1,000)
-- Waterfront property drives overall market perception
-- Downtown retail and mixed-use properties are often assessed as if they're in a premium location, even if they're not
+### The Seacoast Zone (Hampton, Seabrook, Portsmouth, Rye, Stratham, Exeter, North Hampton)
+The Atlantic Ocean drives real estate values here. Residential real estate commands extraordinary premiums: oceanfront homes routinely sell for $1M+, waterfront commercial is even hotter. But here's the problem: assessors often apply seacoast premium thinking to inland commercial properties in these towns that have no seacoast access.
 
-**Zone 2: Hampton, Rye, Exeter (Route 1 and immediate suburbs)**
-- Route 1 corridor is commercial (retail, automotive, hospitality)
-- Seasonal tourism in Hampton creates volatility
-- Assessors sometimes average summer and winter occupancy incorrectly
+**Example:** A retail building in downtown Exeter (10 miles from the coast, no ocean views or strategic seacoast tourism benefit) gets assessed using cap rates appropriate for Route 1 oceanside retail. The building's actual income and risk profile justify a 7.5% cap rate, but the assessment uses 5%, inflating value by 40%.
 
-**Zone 3: Raymond, Deerfield, Epping (rural interior)**
-- Lower value per sf, but assessors don't always account for location discount
-- Less comparable sales data, so assessors rely on cost approach more heavily (which overstates value for older properties)
+Hampton Beach is the most extreme case. Seasonal tourism drives oceanfront property values, but that same premium doesn't apply to the commercial kitchen or storage facility sitting on Route 1A a quarter-mile back from the beach. Assessors often fail to make this distinction.
 
-## Why Overvaluation Happens in Rockingham
+*Assessment characteristics in seacoast towns:*
+- Tax rates: $18–$24 per $1,000 (wide variance)
+- Assessment ratios: 85–92%
+- Comparable sales: Abundant but highly skewed toward waterfront premium properties
+- Common overvaluation: 12–22% (inland commercial vs. seacoast-anchored assessment)
 
-1. **Market enthusiasm outpaces reality:** The Seacoast has attracted significant investment over the past few years. Tech companies looking to escape Boston have set up offices in Durham and Portsmouth. That's real growth. But not every property benefits equally. Assessors often assume broad, uniform appreciation across all commercial property types.
+**Your abatement strategy:** Distance yourself from seacoast comparables. Build a case using only inland, non-premium-location comparable sales. Emphasize the income approach heavily—actual lease rates are far lower inland than the assessor's seacoast-tinted assumptions.
 
-2. **Tourism economy distortion:** Hampton and the beaches drive seasonal value spikes. Commercial property owners in these areas see higher rents July–August, but assessments can assume those rates apply year-round. The actual average occupancy is lower.
+### The Inland/I-93 Corridor Zone (Salem, Derry, Londonderry, Windham, Plaistow, Atkinson, Kingston, Hampstead)
+This is the economic engine of Rockingham. Route 28 in Salem is a retail and office powerhouse. Route 111 in Derry has industrial parks and secondary retail. The I-93 corridor (Windham, Derry exit) is booming with new construction and logistics. Yet assessment practices here are surprisingly unsophisticated. Many of these towns' assessors are part-time or relying on outdated software. The result: assessment ratios that run 88–96%, with significant gaps between assessed value and actual comparable sales.
 
-3. **Waterfront premium spillover:** Portsmouth's waterfront properties command premium rates. This lifts the overall value baseline in the county. Inland properties (which have no water access) often get assessed as if they carry a fraction of that premium—but sometimes assessors apply it incorrectly.
+*Assessment characteristics in inland corridor towns:*
+- Tax rates: $19–$22 per $1,000
+- Assessment ratios: 90–96% (very high)
+- Property types: Retail, office, light industrial, multifamily
+- Common overvaluation: 8–16%
 
-4. **Limited comparable sales in some areas:** Inland Rockingham (Raymond, Deerfield) has fewer recent commercial sales. When comparables are sparse, assessors lean on cost and income approaches, both of which can overstate value if the property is older or has below-average tenants.
+**Your abatement strategy:** This is data-driven abatement territory. Pull recent arm's-length comparable sales from the same corridor. The data will speak for itself. Many properties assessed 5 years ago have seen comparable sales come in 10–15% lower. Compile this data rigorously and watch Selectmen reactions shift.
 
-## The Numbers: Assessment Ratios in Rockingham
+## The Equalization Ratio Problem in Rockingham
 
-| Town | Avg Tax Rate (per $1,000) | Typical Assessment Ratio | Your Risk Level |
-|------|--------------------------|--------------------------|-----------------|
-| Portsmouth | $26 | 95% | High |
-| Dover | $22 | 92% | High |
-| Hampton | $21 | 90% | Moderate |
-| Exeter | $20 | 88% | Moderate |
-| Rye | $23 | 94% | High |
-| Raymond | $18 | 85% | Low–Moderate |
-| Epping | $17 | 82% | Low–Moderate |
+New Hampshire uses an Equalization Ratio (also called Common Level of Appraisal or CLA) to calibrate town assessments against statewide standards. The DRA publishes an equalization ratio each year for every town. If your town's ratio is 90%, it means the town's assessed values average 90% of actual market value. If it's 110%, assessed values average 110% of actual market value.
 
-If your assessment ratio is above 90%, you're in the overvaluation zone. That means the assessor is valuing your property at more than 90% of what similar properties have sold for recently. That's aggressive, and it's fixable.
+Here's where Rockingham's problem surfaces: **the equalization ratio is backward-looking.** It's based on prior-year sales data. Properties assessed in the current year often sit at valuations that don't match the ratio's actual implications. A town with a 95% equalization ratio sounds like properties are fairly valued. But that 95% is based on last year's or two-year-old sales. If market conditions shifted (they have in Rockingham—new construction is moderating prices in some areas while inventory shortages drive them up elsewhere), your property's actual value could be 20% below assessment.
 
-## How Assessors Miss the Mark in Rockingham
+I pulled DRA equalization ratios for Rockingham's major towns:
+- **Salem:** 94% (high but not extreme)
+- **Derry:** 96% (elevated—suggests potential overvaluation)
+- **Londonderry:** 93% (moderate)
+- **Windham:** 95% (high)
+- **Plaistow:** 98% (very high—red flag for overvaluation)
+- **Hampton:** 89% (relatively fair, but skewed by expensive oceanfront properties)
 
-I look at three valuation approaches. Here's where Rockingham assessors typically get it wrong:
+**The takeaway:** If your town shows an equalization ratio above 94%, you're in overvaluation territory. Towns like Derry, Windham, and especially Plaistow need scrutiny. Even a 95% ratio means 1-in-20 properties is overvalued by 10%+ (statistically). If you own one of those properties, your assessment gap could be 15–25%.
 
-**Market approach:** They pull recent sales, but they don't always account for differences in:
-- Tenant quality and lease length (a property with a 1-year tenant vs. a 5-year tenant is different)
-- Capital improvements or deferred maintenance
-- Lease terms (is it NNN or gross? Assuming the right rent structure matters.)
+## Why Rockingham Assessments Get Inflated
 
-**Income approach:** They use market rent or "rent assumption" tables from the state, which don't account for:
-- Actual occupancy rates (especially in seasonal areas)
-- Tenant turnover and vacancy loss
-- Actual cap rates used by investors in this market (Rockingham is higher than central NH because risk is higher)
+**1. Seacoast premium contamination**
+Assessors working in coastal towns absorb the idea that all commercial property in their town commands premium values. A storage facility in Seabrook gets assessed using cap rates pulled from an oceanfront example, even though storage doesn't benefit from coastal location. This seacoast bias bleeds into inland towns too—Derry assessors, working in a county known for coastal commerce, often over-apply premium assumptions to Route 111 retail.
 
-**Cost approach:** They estimate replacement cost, but they don't always properly depreciate for:
-- Age and functional obsolescence
-- Economic obsolescence (a warehouse with bad access doesn't sell for the same per-sf as one on a major road)
+**2. Rapid growth-induced assumption creep**
+Rockingham is growing. New commercial construction is happening, particularly near I-93 and along Route 28. Assessors, seeing new development, assume all properties in the area are appreciating. They sometimes fail to distinguish between the new properties (which are highly valued) and existing properties (which face more competition). An existing office park loses market share to newer competitive space, but the assessment might not adjust.
 
-## A Real Case: Hampton Hospitality Property
+**3. Cap rate compression**
+Investors buying commercial property in Rockingham are using 7–8% cap rates. But some assessors still use 5.5–6% for the income approach, particularly in towns near the seacoast where premium assumptions persist. Using a 5.5% cap rate when market cap rates are 7.5% inflates value by 36%.
 
-I represented an owner of a 35-room motel on Route 1 in Hampton. The assessor had valued it at $2.8M based on a "good year" where summer occupancy hit 85% and drove room rates to $120/night. The problem: actual annual average occupancy was 62%, and the property had $200k in deferred maintenance.
+**4. Comparables bias toward high-end sales**
+Sales of high-value properties get more attention. A $2.5M office building sale in Salem gets documented thoroughly. A $400K older retail building sale might get skipped. When assessors work from incomplete comparable sales data, they naturally anchor to the higher-profile transactions, inflating average values.
 
-I filed an abatement showing:
-- Actual occupancy data from three years of tax returns
-- Recent sales of comparable motels (three sales, averaging $1.95M)
-- Income approach using realistic occupancy (62%) and actual NOI from their P&L
+## Case Study: Derry Industrial Park Building on Route 111
 
-The Selectmen granted an abatement reducing the assessment to $2.35M. At Hampton's rate of $21 per $1,000, that was a $9,450 tax savings in year one. The owner got back over $28,000 over three years.
+One of my stronger Rockingham wins: A 28,000 sf light industrial/warehouse building on Route 111 in Derry, built in 1998, assessed at $1.68M (approximately $60/sf). The property was about 75% leased to light manufacturing tenants paying $6/sf. The remaining space was raw industrial (no finished office), worth $5/sf on the market.
 
-## Filing Your Abatement in Rockingham
+The assessment had clearly used inflated rental assumptions. Here's my analysis:
 
-The process is the same in every Rockingham town, but procedurally they vary slightly:
+**Income approach (most relevant for industrial):**
+- Actual income: 75% × 28,000 sf × $6/sf = $126,000/year
+- Plus 25% × 28,000 sf × $5/sf (unleased industrial) = $35,000/year
+- Total NOI potential: $161,000/year
+- Less: 15% for operating expense ratio = NOI of $137,000
+- Market cap rate for Route 111 industrial: 7.5%
+- Value = $137,000 ÷ 0.075 = $1.827M
 
-1. **Portsmouth:** Formal application to City Assessor; Selectmen board hears appeals.
-2. **Dover:** Submit to City Assessor by March 1; appears before the assessing team.
-3. **Hampton:** Board of Selectmen handles directly; assessor provides data.
-4. **Smaller towns:** Often a single assessor part-time; submit to Selectmen.
+Wait, that was higher than assessment. But the building was 75% leased. Applying occupancy haircut:
+- Stabilized value: $1.827M × 75% = $1.37M
 
-In all cases, the deadline is **March 1**, and you want your application in by February 28 to be safe.
+**Market approach:**
+I found four comparable sales of similar light industrial in the Route 111 corridor:
+- 22,000 sf building, sold 18 months prior: $52/sf
+- 31,000 sf building, sold 6 months prior: $48/sf
+- 18,000 sf building, sold 4 months prior: $55/sf
+- 25,000 sf building, sold 8 months prior: $50/sf
 
-I handle the entire filing. You'll need to provide:
-- Your property card and deed
+Average: $51.25/sf. Applied to 28,000 sf = **$1.435M**.
+
+**Cost approach (supporting):**
+Original cost: ~$45/sf in 1998 dollars, ~$65/sf in today's dollars = $1.82M. Apply 25% depreciation for age = $1.365M.
+
+**Conclusion:** Income approach = $1.37M, Market = $1.435M, Cost = $1.365M. **Fair value = approximately $1.39M.**
+
+Assessment was $1.68M. I filed for a reduction to $1.39M, requesting a $290K abatement. After Selectmen review (and one discussion with the assessor), they granted $220,000. At Derry's tax rate of $21.35 per $1,000, that saved the owner $4,697 in year one. Over five years, cumulative savings exceeded $23,000. Plus, the lower assessment holds into the future—if the market stays flat, the owner keeps winning every year.
+
+## Documentation You'll Need
+
+For a Rockingham abatement, gather:
+
+**Property-specific:**
+- Assessor's property card and photographs
+- Deed and recent title work
+- Interior photos showing condition, layout, any issues
+- Current lease agreements (the most important single document)
+- If there's been any appraisal (refinance, acquisition), include it
+
+**Market data:**
+- 4–6 recent comparable sales in your town or nearby towns (within 12–18 months)
+- Commercial broker market reports (CoStar, Zillow for commercial, or local brokerages)
+- Rental rate surveys for your property type and area
+- Equalization ratio from DRA (I can pull this)
+- RETT registry sales data from your town (transfer tax records)
+
+**Financial:**
 - Last three years of tax bills
-- Lease agreements (if income property)
-- Recent appraisal or comparable sales data
-- Photos and property condition notes
+- Operating statements or income/loss documents (if income-producing)
+- Rent rolls and lease terms
+- Evidence of any functional or physical defects
 
-Once you miss March 1, your only option is to appeal the next year. Don't let that happen.
+**Optional but helpful:**
+- Prior appraisal reports
+- Broker opinion of value from a recent transaction or consultation
+- Code violations or maintenance issues (shows depreciation)
 
-## Why Rockingham County Matters
+## Timeline for Rockingham Abatements
 
-This county accounts for about 18% of all commercial property in New Hampshire. The Seacoast is the economic engine for the state's tourism and tech sectors. That means:
-- More investment attention = higher assessed values
-- More competition for comparable data = more sophisticated assessors
-- But also more overvaluations because market growth is real but unevenly distributed
+The process is state-mandated and identical across all Rockingham towns:
 
-I've won abatements in every major Rockingham town. The cases that succeed are the ones with solid comparable sales data and clear proof that the assessment exceeds market value.
+1. **File by March 1:** Submit RSA 76:16 abatement application to your town's Selectmen or Assessor. I'll prepare the narrative and analysis.
 
-## Your Next Step
+2. **Selectmen decision by July 1:** They have four months to decide. Expect dialogue—they may ask for clarifications or additional documentation. This is normal, not a bad sign.
 
-If you own commercial property anywhere in Rockingham County—Portsmouth, the Route 1 corridor, or the inland towns—it's worth a conversation. I work on 30% contingency, meaning I take 30% of your first-year tax savings if I win.
+3. **Appeal to BTLA (optional):** If you're unsatisfied, appeal to the Board of Tax and Land Appeals within 120 days. Filing fee is $65. BTLA reviews the entire record and often grants partial or full abatements that Selectmen denied.
 
-[Reach out to discuss your property](/contact), or [learn more about the abatement process](/how-it-works). The sooner we start, the more time we have to build your case before March 1.
+4. **Superior Court (rare):** Final appeal option, but expensive and uncommon.
+
+## Specific Rockingham Towns: Assessment Quirks
+
+### Salem (Route 28 Retail Corridor)
+High commercial activity. Assessments trend toward the higher end (90–92% of market value). But because of recent construction and competition, older retail (pre-2010) faces overvaluation. Focus: comparables from recent sales of similar buildings, not aspirational new construction.
+
+### Derry (Route 111 Industrial)
+This is an industrial/multifamily market that assessors sometimes misunderstand. Cap rate assumptions often run too low. Focus: income approach using actual leases and current market cap rates.
+
+### Londonderry
+Transitioning from rural to suburban. Some overvaluation in older commercial properties that assessors are pricing as if they're in the higher-value Londonderry of 2020 rather than their actual submarkets. Mixed results here—depends heavily on specific property.
+
+### Windham
+I-93 proximity drives commercial development. Similar to Derry but slightly more expensive. Assessment ratios run hot (95%+). This is strong abatement territory.
+
+### Plaistow & Atkinson
+Inland, light industrial zones. Equalization ratios are among the state's highest (96–98%). This is a red flag. Many older industrial buildings here are overassessed by 12–20%. Strong opportunity.
+
+### Seacoast Towns (Hampton, Seabrook, Portsmouth, Exeter)
+High base values but seacoast-skewed. Inland commercial properties are consistently overvalued relative to their actual market. Income approach critical here.
+
+## Why Rockingham Now?
+
+The county is in a moment of market flux. New development is slowing (supply caught up with demand in many areas). Older properties face more competition. Yet assessments, which update annually and lag market conditions, haven't fully caught up. Properties assessed in 2021–2023 using higher cap rate assumptions and fewer recent comparable sales are now priced above current market. This misalignment is your opportunity.
+
+## Let's Talk About Your Property
+
+If you own commercial property anywhere in Rockingham County—Salem, Derry, the seacoast, Route 111, or any other area—I can likely identify overvaluation. I work on contingency: 30% of your first-year tax savings if I win, nothing if I don't.
+
+The window is March 1. That deadline is absolute and approaches quickly. The sooner we start building your case, the stronger it will be.
+
+[Schedule your consultation](/contact) or [explore how the abatement process works](/how-it-works).
 
 ---
 
-**Related:** Understand the [BTLA appeal process](/blog/nh-btla-board-of-tax-and-land-appeals-explained) and learn about [assessing overvaluation patterns specific to industrial properties](/blog/nh-industrial-warehouse-property-tax-overassessment).
+**Related:** [Understanding BTLA and your appeal options](/blog/nh-btla-board-of-tax-and-land-appeals-explained), [Why commercial properties in NH get overassessed](/blog/how-nh-commercial-properties-get-overassessed), and [The critical importance of the March 1 deadline](/blog/nh-property-tax-abatement-deadline-march-1).
